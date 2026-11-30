@@ -21,7 +21,7 @@ videos with it. Copy the *style*; write your own stories, scripts, characters an
 | [docs/08_SET_QUALITY_CELYXI_STUDY.md](docs/08_SET_QUALITY_CELYXI_STUDY.md) | The set-quality bar: why detailed sets read as expensive |
 | [docs/09_CINEMATIC_BLENDER.md](docs/09_CINEMATIC_BLENDER.md) | Textured Blender sets, pose attachments, and reference-based motion review |
 | [docs/10_X_VIDEO_QUALITY.md](docs/10_X_VIDEO_QUALITY.md) | The X reference and the kit’s measured quality comparisons |
-| **[Production standard](docs/11_PUSH_OUT_ROOM_STANDARD.md)** | **The approved Short, timestamped examples, source files and delivery checks** |
+| **[Production standard](docs/11_PUSH_OUT_ROOM_STANDARD.md)** | **The approved visual reference, timestamped examples, source files and delivery checks** |
 
 For Blender, compare motion with `tools/study/qa_motion.py VIDEO --reference REFERENCE` and run `tools/study/audit_cinematic.py PROJECT MP4 --verify-delivery`. The no-reference motion thresholds belong to the earlier web workflow.
 
@@ -61,7 +61,7 @@ Then the world, story, stills check, mix and the PC render: see docs/04_PIPELINE
 
 For an explicitly requested generation, `tools/tts.py --web` assists with the user's ElevenLabs browser session and `--api --yes` uses an approved API key. Keep any credentials local.
 
-Narration, downloaded sound effects, working files, render caches, exported videos and third-party study media are local. For the approved benchmark, keep a private copy of the export at the path in the [production standard](docs/11_PUSH_OUT_ROOM_STANDARD.md).
+The repository includes a [full-length visual reference for the approved Japan Short](reference/japan-office/approved-visual-reference.mp4). Narration, downloaded sound effects, work files, production exports and third-party study media stay local.
 Built on the cartoon-short-kit and github.com/mromidev/claude-animated-shorts (MIT).
 
 ## How the original web pipeline makes a video

@@ -4,11 +4,11 @@ Use this workflow with the [approved Japan office Short and production standard]
 
 ## Start a new short
 
-Use Python, Node.js, Microsoft Edge, Blender 5.3, FFmpeg with the libass filter, Pillow for review sheets, and NumPy for audio preparation and delivery checks. These commands run from the kit root.
+Use Python, Node.js, Microsoft Edge, Blender 5.3, FFmpeg with the libass filter, Pillow for review sheets, NumPy for audio preparation and delivery checks, and OpenCV for motion comparisons. These commands run from the kit root. Install faster-whisper for word-level alignment to the new narration.
 
 ```powershell
 npm ci --prefix tools
-python -m pip install Pillow numpy
+python -m pip install Pillow numpy opencv-python faster-whisper
 python tools/new_project.py my-video --title "My Video"
 python blender/cinematic/render.py projects/my-video review --calibration
 ```
@@ -153,7 +153,7 @@ When an action reaches across the depth of a set, export the shoulder anchor wit
 
 Use the [Japan project source](11_PUSH_OUT_ROOM_STANDARD.md#watch-these-beats-before-staging) for the primary examples. The Dulwich source also has useful worked layouts. In `world.py`, follow `table3` and `dinner_table` for furniture and supported objects, `silver_cover` for a centered handle and rim, and `mic3` for a hinged housing with room inside. In `timeline.py`, follow `attached_props` for the cover, phone, and door. Reuse the construction and contact mechanics for original story assets.
 
-Change the shot when the place, action, or point of view changes. The 61.16-second benchmark averaged 1.75 seconds between detected composition changes and contained 9 detected hard cuts. Its average moving area was 34.1% and the longest still stretch was 0.43 seconds. Review the animation and cut points by eye even when optical flow is close.
+Change the shot when the place, action, or point of view changes. The 61.16-second X reference averaged 1.75 seconds between detected composition changes and contained 9 detected hard cuts. Its average moving area was 34.1% and the longest still stretch was 0.43 seconds. Review the animation and cut points by eye even when optical flow is close.
 
 For a quick prop reveal inside a longer camera move, use the stage's camera accent hook. Push toward the actual model on the corresponding narration, drift through the close-up, and pull back to the main path. This keeps the screen, plate, or control readable without adding a cut to every beat.
 

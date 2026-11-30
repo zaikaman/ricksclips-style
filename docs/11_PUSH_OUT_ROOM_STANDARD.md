@@ -2,6 +2,8 @@
 
 Use the revised cut of *The Job Where You're Paid to Do Nothing* as the kit’s default cinematic benchmark. It is a 59.333-second, 1080 × 1920 Blender short at 30 fps with the approved narration. The [X study](10_X_VIDEO_QUALITY.md) remains a comparison for pacing, depth and motivated camera movement. For each new project, use the supplied visual reference where available and design original characters, environments and story actions.
 
+[Watch or download the bundled visual reference](../reference/japan-office/approved-visual-reference.mp4). It preserves the full edit at 720 × 1280 and 30 fps, including the captions. Follow the beats below with the matching scene files open.
+
 ## Watch these beats before staging
 
 | Time in the approved cut | Look for | Where to find the implementation |
@@ -35,15 +37,15 @@ python tools/prepare_cinematic_audio.py projects/my-video
 
 Set `Blender/project.json` to contain the complete chosen take at 30 fps before preparing the mix. The helper checks transcript coverage, preserves approved take speed, and builds `Raw/words.json` and a frame-aligned stereo `Raw/mix.wav`. It targets −14 LUFS and −2 dBTP. Optional `music` takes a `file`, `level_db` and ordered `gain` pairs of seconds and linear gain. Optional `effects` entries use `at`, `file`, `peak_db` and `seconds`. Resolve sound paths from the project folder. An empty JSON object prepares a voice-only mix. Keep the music and effects beneath the narration and audition the cuts.
 
-[Approved caption phrasing](../projects/japans-push-out-room/caption-phrases.txt) · [Approved sound cues](../projects/japans-push-out-room/sound-cues.json)
+[Approved caption phrasing](../projects/japans-push-out-room/caption-phrases.txt) · [Approved sound cues](../projects/japans-push-out-room/sound-cues.json) show the caption groupings and where the edit places effects and ducks the music. Choose appropriately licensed sounds for the new action. The starter accepts a voice-only mix while you block the first shot.
 
 ## Verify against the benchmark
 
 Install OpenCV with `python -m pip install opencv-python` to run the motion comparison. The revised cut passed 24 shot reviews, 31 marked contact windows and 85 caption checks. Its encoded soundtrack measured −14.0 LUFS and −2.0 dBTP. The motion estimator found 36.55% average moving area and a 2.04-second interval between detected composition changes. The X mine reference measured 34.09% and 1.75 seconds respectively. The approved office edit uses 14 detected hard cuts and the mine reference uses 9. Use the comparison to locate pacing and coverage gaps, then judge the actual acting, contact, transitions and legibility by eye.
 
 ```powershell
-python tools/study/qa_motion.py projects/my-video/Rendered/my-video.mp4 --reference projects/japans-push-out-room/Rendered/japans-push-out-room_v2.mp4
+python tools/study/qa_motion.py projects/my-video/Rendered/my-video.mp4 --reference reference/japan-office/approved-visual-reference.mp4
 python tools/study/audit_cinematic.py projects/my-video projects/my-video/Rendered/my-video.mp4 --verify-delivery
 ```
 
-The approved MP4 and working audio are local media. Keep a private copy of `projects/japans-push-out-room/Rendered/japans-push-out-room_v2.mp4` when moving the kit to a new machine. Its project sources, production inputs and shot timings identify the same version.
+The bundled reference is a silent copy for visual comparisons. The full master and working audio are local. Use the mix targets above and audition the new short with its own soundtrack.

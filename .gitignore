@@ -38,6 +38,7 @@ out/
 *.flac
 *.ogg
 *.mp4
+!/reference/japan-office/approved-visual-reference.mp4
 *.mov
 *.mkv
 *.webm
