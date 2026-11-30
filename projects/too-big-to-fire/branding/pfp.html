@@ -1,0 +1,104 @@
+<!doctype html><html><head><style>@font-face{font-family:Lilita;src:url(/fonts/LilitaOne.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="1024" height="1024"></canvas>
+<script type="module">
+import * as T from '/web/toon.js';
+await document.fonts.load('80px Lilita');
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const W = 1024, H = 1024, cx = W / 2, cy = H / 2;
+
+// 1. Vibrant radial golden-amber comic sunburst (pops in tiny YouTube circular avatars!)
+const bg = g.createRadialGradient(cx, cy - 40, 80, cx, cy, 620);
+bg.addColorStop(0, '#ffe066');
+bg.addColorStop(0.65, '#f2b82e');
+bg.addColorStop(1, '#dc8e18');
+g.fillStyle = bg; g.fillRect(0, 0, W, H);
+
+// Subtle comic sunburst rays
+g.save(); g.translate(cx, cy + 40);
+for (let i = 0; i < 16; i++) {
+  g.beginPath(); g.moveTo(0, 0);
+  const a0 = (i / 16) * Math.PI * 2, a1 = ((i + 0.45) / 16) * Math.PI * 2;
+  g.arc(0, 0, 800, a0, a1); g.closePath();
+  g.fillStyle = 'rgba(255, 246, 200, 0.22)'; g.fill();
+}
+g.restore();
+
+// Subtle hand-drawn notebook grid lines (nod to "Sketchy")
+g.strokeStyle = 'rgba(46, 33, 29, 0.07)'; g.lineWidth = 3;
+for (let x = 64; x < W; x += 64) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
+for (let y = 64; y < H; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+
+// Soft white radial halo behind the mascot so face & dark outline pop at 36px avatar size
+const halo = g.createRadialGradient(cx, cy + 10, 40, cx, cy + 10, 390);
+halo.addColorStop(0, 'rgba(255, 255, 255, 0.55)');
+halo.addColorStop(0.65, 'rgba(255, 250, 225, 0.22)');
+halo.addColorStop(1, 'rgba(255, 250, 225, 0)');
+g.fillStyle = halo; g.fillRect(0, 0, W, H);
+
+// 2. Signature "Sketchy Stories" Mascot — locked Ricks style at weight: 1.35!
+// Framed waist-up so the expressive face + fedora + pencil/magnifier fill the YouTube circle cleanly
+const mascot = {
+  outfit: 'trench',
+  top: '#c98842',
+  shirt: '#f6f3ee',
+  tie: '#d92f2f',
+  hat: 'fedora',
+  hatCol: '#2e2a35',
+  band: '#d92f2f',
+};
+
+// Draw chunky #2 cartoon pencil behind/in left hand
+const drawPencil = (x, y, ang) => {
+  g.save(); g.translate(x, y); g.rotate(ang);
+  g.lineJoin = 'round'; g.lineCap = 'round';
+  // yellow barrel
+  g.fillStyle = '#ffcf33'; g.strokeStyle = '#2b1f1c'; g.lineWidth = 13;
+  g.beginPath(); g.roundRect(-28, -220, 56, 270, 8); g.fill(); g.stroke();
+  // subtle highlight stripe
+  g.fillStyle = '#ffe680'; g.fillRect(-14, -210, 14, 250);
+  // metal ferrule
+  g.fillStyle = '#cfd6de'; g.beginPath(); g.rect(-28, -260, 56, 42); g.fill(); g.stroke();
+  // pink eraser
+  g.fillStyle = '#f2798f'; g.beginPath(); g.roundRect(-28, -310, 56, 54, [18, 18, 0, 0]); g.fill(); g.stroke();
+  // wood cone tip
+  g.fillStyle = '#efd0a4'; g.beginPath(); g.moveTo(-28, 50); g.lineTo(28, 50); g.lineTo(0, 128); g.closePath(); g.fill(); g.stroke();
+  // graphite tip
+  g.fillStyle = '#2b1f1c'; g.beginPath(); g.moveTo(-12, 95); g.lineTo(12, 95); g.lineTo(0, 128); g.closePath(); g.fill();
+  g.restore();
+};
+
+// Mascot centered cleanly inside circular safe zone (head center around y=485)
+g.save();
+g.translate(cx - 8, 1525);
+g.scale(1.88, 1.88);
+T.rick(g, mascot, {
+  pose: 'stand',
+  expr: 'sly',
+  look: 0.25,
+  L: 'hip',
+  R: 'holdUp',
+  propR: 'magnifier',
+  headTilt: -4,
+  weight: 1.35,
+});
+g.restore();
+
+// Slanted giant pencil tucked playfully on the left side for instant "Sketchy" recognition!
+drawPencil(195, 675, -0.42);
+
+// Little comic sparkle accents around the fedora & magnifier
+const star = (x, y, r, col = '#fff8dc') => {
+  g.save(); g.translate(x, y); g.fillStyle = col; g.strokeStyle = '#2b1f1c'; g.lineWidth = 7;
+  g.beginPath();
+  for (let i = 0; i < 8; i++) {
+    const a = (i * Math.PI) / 4, rad = i % 2 === 0 ? r : r * 0.34;
+    i ? g.lineTo(Math.cos(a) * rad, Math.sin(a) * rad) : g.moveTo(Math.cos(a) * rad, Math.sin(a) * rad);
+  }
+  g.closePath(); g.fill(); g.stroke(); g.restore();
+};
+star(815, 295, 34);
+star(195, 310, 24);
+star(845, 420, 18, '#76e040');
+
+window.ready = true;
+</script></body></html>

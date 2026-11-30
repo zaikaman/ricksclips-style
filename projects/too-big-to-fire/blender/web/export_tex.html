@@ -1,0 +1,10 @@
+<!doctype html><html><head><style>@font-face{font-family:Lilita;src:url(/LilitaOne.ttf)}</style></head><body style="margin:0;background:#000">
+<script type="module">
+try {
+  await document.fonts.load('40px Lilita');
+  const { TEXTURES } = await import('./textures.js');
+  window.texture = (name) => TEXTURES[name]().toDataURL('image/png');
+  window.textureNames = Object.keys(TEXTURES);
+  window.ready = true;
+} catch (e) { console.error(e); window.failed = String(e); }
+</script></body></html>

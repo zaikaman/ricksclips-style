@@ -1,0 +1,52 @@
+export const cast={
+  oobah:{hairStyle:'curly',hair:'#665142',outfit:'hoodie',top:'#ba533c',print:'#d4a560'},
+  host:{hairStyle:'curly',hair:'#665142',outfit:'suit',top:'#76404b',shirt:'#e8d4b7',tie:'#ca903d'},
+  ava:{hairStyle:'long',hair:'#463248',glasses:'round',outfit:'trench',top:'#c8954f'},
+  rob:{hat:'beanie',hatCol:'#3e7575',outfit:'hoodie',top:'#487795'},
+  georgia:{hairStyle:'bun',hair:'#553d30',outfit:'suit',top:'#81536e',shirt:'#e7c4b1'},
+  chef:{hat:'cap',hatCol:'#e3d8c2',outfit:'lab',shirt:'#4d7a70'},
+  dj:{hat:'cap',hatCol:'#d0aa56',outfit:'hoodie',top:'#675792',print:'#d3a261'}
+};
+
+export const banks={
+  oobah:{
+    ponder:{expr:'think',gaze:1,L:'chin',l:'hang',R:'hip',tilt:5,blink:true},
+    click:{expr:'think',stop:'sly',gaze:1,R:'hold',r:'hang',L:'hold',l:'hip',tilt:5},
+    reveal:{expr:'sly',stop:'beam',gaze:.62,R:'point',r:'holdUp',L:'hip',l:'hip',tilt:-6},
+    phone:{expr:'shock',stop:'smirk',gaze:.65,R:'ear',r:'holdUp',L:'hip',tilt:3,detachedArm:'R'},
+    deflect:{expr:'smirk',gaze:-.43,L:'hip',R:'hang',r:'mouth',talk:true},
+    street:{expr:'think',stop:'sly',gaze:1,R:'point',r:'hold',tilt:3},
+  },
+  host:{
+    flourish:{expr:'grin',stop:'sly',gaze:.88,R:'wave',r:'holdUp',L:'hip',l:'hip',tilt:-5,detachedArm:'R'},
+    menu:{expr:'grin',stop:'smirk',gaze:.9,R:'point',r:'hold',L:'hip',l:'hip',tilt:-5},
+    plate:{expr:'smile',stop:'grin',gaze:-.65,L:'wave',l:'holdUp',R:'hip',r:'hip',tilt:4,detachedArm:'L'},
+    open:{expr:'nervous',stop:'beam',gaze:1,R:'hip',L:'hold',tilt:-11,detachedArm:'L'},
+    watch:{expr:'think',stop:'shock',gaze:-1,L:'chin',l:'hip',R:'hip',r:'hip',tilt:6,blink:true},
+    triumph:{expr:'shock',stop:'beam',gaze:.75,R:'up',r:'hang',L:'wave',l:'hip',tilt:-6},
+  },
+  ava:{
+    skeptic:{expr:'smile',stop:'shock',gaze:-.9,L:'mouth',l:'hold',tilt:8,blink:true},
+    ketchup:{expr:'think',stop:'stern',gaze:-1,L:'point',l:'chin',R:'hip',tilt:-6},
+    type:{expr:'sly',stop:'smile',gaze:.56,L:'hold',l:'hold',R:'hold',r:'holdUp',tilt:6},
+    booking:{expr:'grin',gaze:.9,R:'up',r:'hold',L:'hold',l:'hold',talk:true,seated:true},
+  },
+  rob:{
+    type:{expr:'smirk',stop:'beam',gaze:.54,L:'hold',l:'holdUp',R:'hold',r:'hold',tilt:-4},
+    arrival:{expr:'smile',stop:'grin',gaze:-.83,R:'wave',r:'holdUp',L:'hang',tilt:8},
+    dine:{expr:'think',stop:'grin',gaze:-.73,L:'thumb',l:'hold',R:'hold',r:'hold',seated:true,blink:true},
+  },
+  georgia:{
+    flinch:{expr:'think',stop:'nervous',gaze:-1,L:'mouth',l:'cross',R:'cross',r:'cross',tilt:12},
+    cheer:{expr:'grin',stop:'beam',gaze:-.52,R:'wave',L:'up',l:'hip',tilt:-7},
+    type:{expr:'sly',stop:'grin',gaze:-.3,L:'hold',R:'hold',r:'holdUp',tilt:3},
+    dine:{expr:'smile',stop:'beam',gaze:-.58,R:'thumb',r:'hold',L:'hold',seated:true,blink:true},
+  },
+  chef:{
+    push:{expr:'stern',stop:'think',gaze:-.37,L:'point',l:'hold',R:'hip',r:'hip',tilt:-5},
+    plate:{expr:'smirk',stop:'beam',gaze:.58,R:'thumb',r:'hold',L:'hip',l:'hip',tilt:4},
+  },
+  dj:{
+    deck:{expr:'grin',stop:'beam',gaze:.7,L:'hold',l:'hold',R:'up',r:'hold',tilt:-10,blink:true}
+  }
+};

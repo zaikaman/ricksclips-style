@@ -1,0 +1,43 @@
+<!doctype html><html><head><style>@font-face{font-family:Lilita;src:url(/fonts/LilitaOne.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="2400" height="2050"></canvas>
+<script type="module">
+import * as T from '/web/toon.js';
+await document.fonts.load('40px Lilita');
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+g.fillStyle = '#efc35d'; g.fillRect(0, 0, cv.width, cv.height);
+const lab = (t, x, y, sz = 40) => { g.fillStyle = '#2e211d'; g.font = `${sz}px Lilita`; g.textAlign = 'center'; g.fillText(t, x, y); };
+const draw = (k, x, y, s, opts = {}) => { g.save(); g.translate(x, y); g.scale(s, s); T.rick(g, T.CHAR[k], opts); g.restore(); };
+lab('THE 11-DAY FIRING  -  CAST SHEET (locked Ricks style)', 1200, 80, 64);
+// row 1: main cast
+const main = [
+  ['jensen', 'Jensen (CEO)', { expr: 'smugsmile', L: 'hang', R: 'wave' }],
+  ['potus', 'The President', { expr: 'smirk', L: 'hang', R: 'holdUp', propR: 'redphone' }],
+  ['chair', 'Board Chair', { expr: 'angry', L: 'hip', R: 'point' }],
+  ['boardB', 'Board: Gerald', { expr: 'stern', L: 'cross', R: 'cross' }],
+  ['boardC', 'Board: Doug', { expr: 'nervous', L: 'hang', R: 'hold', propR: 'key' }],
+  ['boardD', 'Board: Renee', { expr: 'shock', L: 'up', R: 'up' }],
+];
+main.forEach(([k, n, o], i) => { const x = 220 + i * 392; draw(k, x, 870, 0.95, o); lab(n, x, 930); });
+// row 2: Jensen + President acting range
+lab('Acting range', 1200, 1010, 46);
+const acts = [
+  ['jensen', 'booted', { expr: 'shock', L: 'up', R: 'up', propR: null }],
+  ['jensen', 'stroll back', { expr: 'smugsmile', L: 'hang', R: 'hold', propR: 'coffee', walk: 0.25 }],
+  ['jensen', '"my bad"', { expr: 'grin', L: 'hip', R: 'wave', headTilt: -8 }],
+  ['jensen', 'busted', { expr: 'nervous', L: 'hold', R: 'hang', propL: 'paper' }],
+  ['potus', 'on the line', { expr: 'grin', L: 'mouth', R: 'thumb', propL: 'redphone' }],
+  ['potus', '"tremendous"', { expr: 'beam', L: 'point', R: 'up' }],
+];
+acts.forEach(([k, n, o], i) => { const x = 220 + i * 392; draw(k, x, 1500, 0.62, o); lab(n, x, 1550, 36); });
+// row 3: extras
+lab('Extras (reactors)', 1200, 1630, 46);
+const ex = [
+  ['staffA', 'Staff', { expr: 'shock', L: 'mouth', R: 'hang' }],
+  ['staffB', 'Staff', { expr: 'laugh', L: 'hang', R: 'point' }],
+  ['staffC', 'Staff', { expr: 'nervous', L: 'hold', R: 'hang', propL: 'phone' }],
+  ['guard', 'Security', { expr: 'stern', L: 'cross', R: 'cross' }],
+  ['investor', 'Investor', { expr: 'nervous', L: 'hang', R: 'staff', propR: 'forsale' }],
+];
+ex.forEach(([k, n, o], i) => { const x = 330 + i * 435; draw(k, x, 1990, 0.5, o); lab(n, x, 2035, 32); });
+window.ready = true;
+</script></body></html>

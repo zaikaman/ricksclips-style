@@ -1,0 +1,938 @@
+{
+  "sample_interval_seconds": 2.0,
+  "clips": [
+    {
+      "sheets": "reference",
+      "file": "x-video-2125632809008250970-1-1920p.mp4",
+      "duration": 61.161361,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "35212800/1173761",
+        "bit_rate": "6760397"
+      },
+      "audio": {
+        "integrated_lufs": -14.1,
+        "range_lu": 2.7,
+        "true_peak_dbtp": -1.6
+      },
+      "motion": {
+        "duration": 61.10005205493457,
+        "moving": 94.43535188216039,
+        "local": 91.59847244953629,
+        "dead": 5.564648117839607,
+        "longest": 0.4333337025172665,
+        "area": 34.0922966003418,
+        "composition": 1.7457157729981307,
+        "cuts": 9,
+        "cuts_minute": 8.837963010481403,
+        "roll": 45.00818330605565,
+        "pullback": 15.057283142389524,
+        "events": [
+          {
+            "time": 0.867,
+            "kind": "move"
+          },
+          {
+            "time": 2.0,
+            "kind": "move"
+          },
+          {
+            "time": 2.667,
+            "kind": "move"
+          },
+          {
+            "time": 3.967,
+            "kind": "move"
+          },
+          {
+            "time": 4.133,
+            "kind": "move"
+          },
+          {
+            "time": 7.933,
+            "kind": "move"
+          },
+          {
+            "time": 9.2,
+            "kind": "cut"
+          },
+          {
+            "time": 10.7,
+            "kind": "cut"
+          },
+          {
+            "time": 16.1,
+            "kind": "cut"
+          },
+          {
+            "time": 17.7,
+            "kind": "move"
+          },
+          {
+            "time": 18.967,
+            "kind": "move"
+          },
+          {
+            "time": 20.833,
+            "kind": "move"
+          },
+          {
+            "time": 21.467,
+            "kind": "move"
+          },
+          {
+            "time": 22.033,
+            "kind": "move"
+          },
+          {
+            "time": 24.533,
+            "kind": "cut"
+          },
+          {
+            "time": 27.467,
+            "kind": "move"
+          },
+          {
+            "time": 28.867,
+            "kind": "move"
+          },
+          {
+            "time": 30.067,
+            "kind": "move"
+          },
+          {
+            "time": 31.0,
+            "kind": "move"
+          },
+          {
+            "time": 31.667,
+            "kind": "move"
+          },
+          {
+            "time": 33.533,
+            "kind": "move"
+          },
+          {
+            "time": 34.567,
+            "kind": "move"
+          },
+          {
+            "time": 35.667,
+            "kind": "cut"
+          },
+          {
+            "time": 40.4,
+            "kind": "move"
+          },
+          {
+            "time": 43.167,
+            "kind": "move"
+          },
+          {
+            "time": 45.333,
+            "kind": "cut"
+          },
+          {
+            "time": 46.233,
+            "kind": "cut"
+          },
+          {
+            "time": 51.2,
+            "kind": "move"
+          },
+          {
+            "time": 51.833,
+            "kind": "move"
+          },
+          {
+            "time": 52.733,
+            "kind": "move"
+          },
+          {
+            "time": 53.133,
+            "kind": "move"
+          },
+          {
+            "time": 53.767,
+            "kind": "cut"
+          },
+          {
+            "time": 54.667,
+            "kind": "move"
+          },
+          {
+            "time": 54.733,
+            "kind": "cut"
+          },
+          {
+            "time": 55.7,
+            "kind": "move"
+          }
+        ]
+      }
+    },
+    {
+      "sheets": "01-dark-sunglasses-bank-heist",
+      "file": "dark-sunglasses-bank-heist.mp4",
+      "duration": 45.2,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "bit_rate": "9026236"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "range_lu": 2.6,
+        "true_peak_dbtp": -1.9
+      },
+      "motion": {
+        "duration": 45.166666666666664,
+        "moving": 96.75276752767527,
+        "local": 79.55719557195572,
+        "dead": 3.247232472324723,
+        "longest": 0.43333333333333335,
+        "area": 12.984697341918945,
+        "composition": 1.9637681159420288,
+        "cuts": 21,
+        "cuts_minute": 27.89667896678967,
+        "roll": 70.03690036900369,
+        "pullback": 2.8044280442804426,
+        "events": [
+          {
+            "time": 1.533,
+            "kind": "cut"
+          },
+          {
+            "time": 3.167,
+            "kind": "cut"
+          },
+          {
+            "time": 7.7,
+            "kind": "cut"
+          },
+          {
+            "time": 9.533,
+            "kind": "cut"
+          },
+          {
+            "time": 10.733,
+            "kind": "cut"
+          },
+          {
+            "time": 12.1,
+            "kind": "move"
+          },
+          {
+            "time": 14.367,
+            "kind": "cut"
+          },
+          {
+            "time": 16.133,
+            "kind": "cut"
+          },
+          {
+            "time": 18.333,
+            "kind": "cut"
+          },
+          {
+            "time": 20.433,
+            "kind": "cut"
+          },
+          {
+            "time": 24.367,
+            "kind": "cut"
+          },
+          {
+            "time": 27.567,
+            "kind": "cut"
+          },
+          {
+            "time": 29.4,
+            "kind": "cut"
+          },
+          {
+            "time": 31.567,
+            "kind": "cut"
+          },
+          {
+            "time": 32.567,
+            "kind": "cut"
+          },
+          {
+            "time": 33.6,
+            "kind": "cut"
+          },
+          {
+            "time": 35.167,
+            "kind": "cut"
+          },
+          {
+            "time": 37.033,
+            "kind": "cut"
+          },
+          {
+            "time": 38.867,
+            "kind": "cut"
+          },
+          {
+            "time": 40.633,
+            "kind": "cut"
+          },
+          {
+            "time": 42.133,
+            "kind": "cut"
+          },
+          {
+            "time": 43.067,
+            "kind": "cut"
+          },
+          {
+            "time": 43.833,
+            "kind": "move"
+          }
+        ]
+      }
+    },
+    {
+      "sheets": "02-tran-organization-false-shuffle_v3",
+      "file": "tran-organization-false-shuffle_v3.mp4",
+      "duration": 50.866667,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "bit_rate": "7145605"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "range_lu": 3.2,
+        "true_peak_dbtp": -2.0
+      },
+      "motion": {
+        "duration": 50.833333333333336,
+        "moving": 96.59016393442623,
+        "local": 80.32786885245902,
+        "dead": 3.4098360655737707,
+        "longest": 0.8666666666666667,
+        "area": 16.14883804321289,
+        "composition": 2.3106060606060606,
+        "cuts": 15,
+        "cuts_minute": 17.704918032786885,
+        "roll": 70.75409836065573,
+        "pullback": 18.0327868852459,
+        "events": [
+          {
+            "time": 1.3,
+            "kind": "move"
+          },
+          {
+            "time": 1.6,
+            "kind": "move"
+          },
+          {
+            "time": 1.933,
+            "kind": "cut"
+          },
+          {
+            "time": 4.967,
+            "kind": "cut"
+          },
+          {
+            "time": 7.833,
+            "kind": "cut"
+          },
+          {
+            "time": 10.533,
+            "kind": "cut"
+          },
+          {
+            "time": 13.0,
+            "kind": "cut"
+          },
+          {
+            "time": 19.733,
+            "kind": "move"
+          },
+          {
+            "time": 20.967,
+            "kind": "move"
+          },
+          {
+            "time": 21.233,
+            "kind": "move"
+          },
+          {
+            "time": 21.567,
+            "kind": "cut"
+          },
+          {
+            "time": 23.1,
+            "kind": "move"
+          },
+          {
+            "time": 24.8,
+            "kind": "cut"
+          },
+          {
+            "time": 27.9,
+            "kind": "cut"
+          },
+          {
+            "time": 29.733,
+            "kind": "cut"
+          },
+          {
+            "time": 31.6,
+            "kind": "cut"
+          },
+          {
+            "time": 35.033,
+            "kind": "cut"
+          },
+          {
+            "time": 39.467,
+            "kind": "cut"
+          },
+          {
+            "time": 42.867,
+            "kind": "move"
+          },
+          {
+            "time": 44.233,
+            "kind": "cut"
+          },
+          {
+            "time": 46.7,
+            "kind": "cut"
+          },
+          {
+            "time": 48.733,
+            "kind": "cut"
+          }
+        ]
+      }
+    },
+    {
+      "sheets": "03-the-sandwich-nobody-was-allowed-to-eat_v2",
+      "file": "the-sandwich-nobody-was-allowed-to-eat_v2.mp4",
+      "duration": 46.466667,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "bit_rate": "18089495"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "range_lu": 1.8,
+        "true_peak_dbtp": -1.9
+      },
+      "motion": {
+        "duration": 46.43333333333333,
+        "moving": 99.06676238334529,
+        "local": 97.34386216798278,
+        "dead": 0.9332376166547021,
+        "longest": 0.43333333333333335,
+        "area": 34.90311813354492,
+        "composition": 2.5796296296296295,
+        "cuts": 8,
+        "cuts_minute": 10.337401292175162,
+        "roll": 84.92462311557789,
+        "pullback": 30.65326633165829,
+        "events": [
+          {
+            "time": 5.367,
+            "kind": "move"
+          },
+          {
+            "time": 6.6,
+            "kind": "move"
+          },
+          {
+            "time": 10.867,
+            "kind": "cut"
+          },
+          {
+            "time": 12.133,
+            "kind": "cut"
+          },
+          {
+            "time": 13.667,
+            "kind": "cut"
+          },
+          {
+            "time": 15.7,
+            "kind": "move"
+          },
+          {
+            "time": 17.4,
+            "kind": "cut"
+          },
+          {
+            "time": 19.633,
+            "kind": "move"
+          },
+          {
+            "time": 20.967,
+            "kind": "move"
+          },
+          {
+            "time": 22.1,
+            "kind": "move"
+          },
+          {
+            "time": 24.067,
+            "kind": "move"
+          },
+          {
+            "time": 25.467,
+            "kind": "move"
+          },
+          {
+            "time": 27.233,
+            "kind": "move"
+          },
+          {
+            "time": 28.233,
+            "kind": "cut"
+          },
+          {
+            "time": 30.2,
+            "kind": "cut"
+          },
+          {
+            "time": 34.333,
+            "kind": "move"
+          },
+          {
+            "time": 35.867,
+            "kind": "cut"
+          },
+          {
+            "time": 37.733,
+            "kind": "cut"
+          }
+        ]
+      }
+    },
+    {
+      "sheets": "04-openai-boardroom-bug_v2",
+      "file": "openai-boardroom-bug_v2.mp4",
+      "duration": 53.466667,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "bit_rate": "9150414"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "range_lu": 1.9,
+        "true_peak_dbtp": -2.0
+      },
+      "motion": {
+        "duration": 53.43333333333333,
+        "moving": 100.0,
+        "local": 94.01122894572677,
+        "dead": 0.0,
+        "longest": 0.0,
+        "area": 13.915297508239746,
+        "composition": 2.2263888888888888,
+        "cuts": 18,
+        "cuts_minute": 20.212102308172177,
+        "roll": 67.31129132875859,
+        "pullback": 15.470991890205866,
+        "events": [
+          {
+            "time": 1.733,
+            "kind": "move"
+          },
+          {
+            "time": 4.4,
+            "kind": "move"
+          },
+          {
+            "time": 6.4,
+            "kind": "cut"
+          },
+          {
+            "time": 7.933,
+            "kind": "cut"
+          },
+          {
+            "time": 10.333,
+            "kind": "move"
+          },
+          {
+            "time": 11.4,
+            "kind": "cut"
+          },
+          {
+            "time": 12.833,
+            "kind": "cut"
+          },
+          {
+            "time": 15.3,
+            "kind": "cut"
+          },
+          {
+            "time": 17.4,
+            "kind": "cut"
+          },
+          {
+            "time": 19.833,
+            "kind": "move"
+          },
+          {
+            "time": 21.233,
+            "kind": "cut"
+          },
+          {
+            "time": 23.933,
+            "kind": "cut"
+          },
+          {
+            "time": 26.7,
+            "kind": "cut"
+          },
+          {
+            "time": 29.9,
+            "kind": "cut"
+          },
+          {
+            "time": 31.567,
+            "kind": "cut"
+          },
+          {
+            "time": 33.3,
+            "kind": "move"
+          },
+          {
+            "time": 38.433,
+            "kind": "cut"
+          },
+          {
+            "time": 40.233,
+            "kind": "cut"
+          },
+          {
+            "time": 43.067,
+            "kind": "cut"
+          },
+          {
+            "time": 44.567,
+            "kind": "cut"
+          },
+          {
+            "time": 46.4,
+            "kind": "cut"
+          },
+          {
+            "time": 48.1,
+            "kind": "cut"
+          },
+          {
+            "time": 50.0,
+            "kind": "cut"
+          },
+          {
+            "time": 51.9,
+            "kind": "move"
+          }
+        ]
+      }
+    },
+    {
+      "sheets": "05-dan-saunders-atm-glitch_v4",
+      "file": "dan-saunders-atm-glitch_v4.mp4",
+      "duration": 57.966667,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "bit_rate": "10913895"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "range_lu": 2.7,
+        "true_peak_dbtp": -1.9
+      },
+      "motion": {
+        "duration": 57.93333333333333,
+        "moving": 100.0,
+        "local": 95.91484464902187,
+        "dead": 0.0,
+        "longest": 0.0,
+        "area": 27.676332473754883,
+        "composition": 2.2282051282051283,
+        "cuts": 11,
+        "cuts_minute": 11.39240506329114,
+        "roll": 69.73532796317606,
+        "pullback": 23.532796317606444,
+        "events": [
+          {
+            "time": 1.4,
+            "kind": "move"
+          },
+          {
+            "time": 3.1,
+            "kind": "move"
+          },
+          {
+            "time": 4.633,
+            "kind": "cut"
+          },
+          {
+            "time": 6.7,
+            "kind": "move"
+          },
+          {
+            "time": 9.633,
+            "kind": "move"
+          },
+          {
+            "time": 13.733,
+            "kind": "cut"
+          },
+          {
+            "time": 15.567,
+            "kind": "move"
+          },
+          {
+            "time": 17.1,
+            "kind": "move"
+          },
+          {
+            "time": 18.967,
+            "kind": "move"
+          },
+          {
+            "time": 20.967,
+            "kind": "cut"
+          },
+          {
+            "time": 24.5,
+            "kind": "cut"
+          },
+          {
+            "time": 26.267,
+            "kind": "cut"
+          },
+          {
+            "time": 28.5,
+            "kind": "move"
+          },
+          {
+            "time": 29.933,
+            "kind": "move"
+          },
+          {
+            "time": 30.9,
+            "kind": "move"
+          },
+          {
+            "time": 32.867,
+            "kind": "cut"
+          },
+          {
+            "time": 34.233,
+            "kind": "cut"
+          },
+          {
+            "time": 37.233,
+            "kind": "cut"
+          },
+          {
+            "time": 38.167,
+            "kind": "move"
+          },
+          {
+            "time": 39.367,
+            "kind": "cut"
+          },
+          {
+            "time": 41.667,
+            "kind": "move"
+          },
+          {
+            "time": 43.933,
+            "kind": "cut"
+          },
+          {
+            "time": 45.3,
+            "kind": "move"
+          },
+          {
+            "time": 46.7,
+            "kind": "move"
+          },
+          {
+            "time": 48.2,
+            "kind": "move"
+          },
+          {
+            "time": 50.167,
+            "kind": "cut"
+          }
+        ]
+      }
+    },
+    {
+      "sheets": "06-The-Fake-Restaurant-That-Became-Number-1-in-London-Blender-ElevenLabs_v4",
+      "file": "The-Fake-Restaurant-That-Became-Number-1-in-London-Blender-ElevenLabs_v4.mp4",
+      "duration": 54.3,
+      "video": {
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1",
+        "bit_rate": "15682349"
+      },
+      "audio": {
+        "integrated_lufs": -14.1,
+        "range_lu": 3.1,
+        "true_peak_dbtp": -1.9
+      },
+      "motion": {
+        "duration": 54.266666666666666,
+        "moving": 86.60933660933661,
+        "local": 85.1965601965602,
+        "dead": 13.39066339066339,
+        "longest": 0.23333333333333334,
+        "area": 34.16909408569336,
+        "composition": 1.750537634408602,
+        "cuts": 9,
+        "cuts_minute": 9.95085995085995,
+        "roll": 77.08845208845209,
+        "pullback": 27.027027027027028,
+        "events": [
+          {
+            "time": 0.833,
+            "kind": "move"
+          },
+          {
+            "time": 1.5,
+            "kind": "move"
+          },
+          {
+            "time": 2.7,
+            "kind": "move"
+          },
+          {
+            "time": 5.567,
+            "kind": "cut"
+          },
+          {
+            "time": 7.733,
+            "kind": "cut"
+          },
+          {
+            "time": 10.333,
+            "kind": "cut"
+          },
+          {
+            "time": 13.033,
+            "kind": "cut"
+          },
+          {
+            "time": 15.6,
+            "kind": "cut"
+          },
+          {
+            "time": 16.8,
+            "kind": "move"
+          },
+          {
+            "time": 17.633,
+            "kind": "move"
+          },
+          {
+            "time": 20.333,
+            "kind": "move"
+          },
+          {
+            "time": 22.533,
+            "kind": "move"
+          },
+          {
+            "time": 25.033,
+            "kind": "cut"
+          },
+          {
+            "time": 27.967,
+            "kind": "cut"
+          },
+          {
+            "time": 30.0,
+            "kind": "move"
+          },
+          {
+            "time": 32.467,
+            "kind": "move"
+          },
+          {
+            "time": 33.267,
+            "kind": "move"
+          },
+          {
+            "time": 34.2,
+            "kind": "cut"
+          },
+          {
+            "time": 38.133,
+            "kind": "move"
+          },
+          {
+            "time": 38.967,
+            "kind": "cut"
+          },
+          {
+            "time": 39.967,
+            "kind": "move"
+          },
+          {
+            "time": 40.533,
+            "kind": "move"
+          },
+          {
+            "time": 42.7,
+            "kind": "move"
+          },
+          {
+            "time": 44.067,
+            "kind": "move"
+          },
+          {
+            "time": 44.433,
+            "kind": "move"
+          },
+          {
+            "time": 45.233,
+            "kind": "move"
+          },
+          {
+            "time": 45.933,
+            "kind": "move"
+          },
+          {
+            "time": 46.767,
+            "kind": "move"
+          },
+          {
+            "time": 48.333,
+            "kind": "move"
+          },
+          {
+            "time": 48.933,
+            "kind": "move"
+          },
+          {
+            "time": 52.9,
+            "kind": "move"
+          }
+        ]
+      }
+    }
+  ]
+}

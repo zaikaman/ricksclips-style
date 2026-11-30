@@ -1,0 +1,82 @@
+<!doctype html><html><head><style>@font-face{font-family:Lilita;src:url(/fonts/LilitaOne.ttf)}body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="2560" height="1440"></canvas>
+<script type="module">
+import * as T from '/web/toon.js';
+await document.fonts.load('160px Lilita');
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const W = 2560, H = 1440, cx = W / 2, cy = H / 2;
+
+// Background: rich deep-teal to slate-blue outer + golden spotlight center (high contrast for desktop, TV, & mobile!)
+const bg = g.createRadialGradient(cx, cy, 120, cx, cy, 1450);
+bg.addColorStop(0, '#ffd859');
+bg.addColorStop(0.42, '#f0ae28');
+bg.addColorStop(0.75, '#2b4c7e');
+bg.addColorStop(1, '#1b2b4a');
+g.fillStyle = bg; g.fillRect(0, 0, W, H);
+
+// Subtle sunburst rays from center
+g.save(); g.translate(cx, cy);
+for (let i = 0; i < 24; i++) {
+  g.beginPath(); g.moveTo(0, 0);
+  const a0 = (i / 24) * Math.PI * 2, a1 = ((i + 0.42) / 24) * Math.PI * 2;
+  g.arc(0, 0, 1700, a0, a1); g.closePath();
+  g.fillStyle = 'rgba(255, 248, 210, 0.12)'; g.fill();
+}
+g.restore();
+
+// Faint sketch-paper grid
+g.strokeStyle = 'rgba(43, 31, 28, 0.08)'; g.lineWidth = 3;
+for (let x = 0; x < W; x += 60) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
+for (let y = 0; y < H; y += 60) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+
+// Safe-zone centered banner card (YouTube mobile/desktop safe area: 1546 x 423 centered around 1280, 720)
+// Mascot on the left of safe zone
+const mascot = { outfit: 'trench', top: '#c98842', shirt: '#f6f3ee', tie: '#d92f2f', hat: 'fedora', hatCol: '#2e2a35', band: '#d92f2f' };
+g.save(); g.translate(765, 1170); g.scale(0.86, 0.86);
+T.rick(g, mascot, { pose: 'stand', expr: 'sly', look: 0.35, L: 'hip', R: 'holdUp', propR: 'magnifier', headTilt: -4, weight: 1.35 });
+g.restore();
+
+// Secondary shocked reactor peeking on right side of safe zone!
+const sidekick = { outfit: 'suit', top: '#2f6f73', shirt: '#f6f3ee', tie: '#e0a526', hairStyle: 'spiky', hair: '#3a2a22' };
+g.save(); g.translate(1845, 1185); g.scale(0.82, 0.82);
+T.rick(g, sidekick, { pose: 'stand', expr: 'shock', look: -0.5, L: 'up', R: 'mouth', headTilt: 5, weight: 1.35 });
+g.restore();
+
+// Center title typography: SKETCHY STORIES
+const drawTitle = (txt, x, y, sz, fill, stroke = '#2b1f1c', lw = 22) => {
+  g.save(); g.font = `${sz}px Lilita`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineJoin = 'round'; g.lineWidth = lw; g.strokeStyle = stroke;
+  // Drop shadow
+  g.fillStyle = 'rgba(43, 31, 28, 0.45)';
+  g.fillText(txt, x + 8, y + 12);
+  g.strokeText(txt, x, y);
+  g.fillStyle = fill;
+  g.fillText(txt, x, y);
+  g.restore();
+};
+
+drawTitle('SKETCHY', 1310, 620, 152, '#ffffff', '#2b1f1c', 26);
+drawTitle('STORIES', 1310, 765, 152, '#ff4d4d', '#2b1f1c', 26);
+
+// Subtitle pill bar
+g.save();
+g.fillStyle = '#2b1f1c'; g.beginPath(); g.roundRect(975, 848, 670, 68, 34); g.fill();
+g.strokeStyle = '#ffffff'; g.lineWidth = 5; g.stroke();
+g.font = '38px Lilita'; g.fillStyle = '#ffe066'; g.textAlign = 'center'; g.textBaseline = 'middle';
+g.fillText('REAL SCANDALS  •  LOOPHOLES  •  WILD SCHEMES', 1310, 884);
+g.restore();
+
+// Floating cartoon sparkles
+const star = (x, y, r, col = '#ffffff') => {
+  g.save(); g.translate(x, y); g.fillStyle = col; g.strokeStyle = '#2b1f1c'; g.lineWidth = 6;
+  g.beginPath();
+  for (let i = 0; i < 8; i++) {
+    const a = (i * Math.PI) / 4, rad = i % 2 === 0 ? r : r * 0.35;
+    i ? g.lineTo(Math.cos(a) * rad, Math.sin(a) * rad) : g.moveTo(Math.cos(a) * rad, Math.sin(a) * rad);
+  }
+  g.closePath(); g.fill(); g.stroke(); g.restore();
+};
+star(925, 575, 26); star(1705, 585, 30, '#76e040'); star(1675, 815, 20);
+
+window.ready = true;
+</script></body></html>

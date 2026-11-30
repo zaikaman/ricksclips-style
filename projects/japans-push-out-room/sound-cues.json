@@ -1,0 +1,258 @@
+{
+  "music": {
+    "file": "../too-big-to-fire/sounds/Music/9_kidding_around.mp3",
+    "level_db": -35.5,
+    "gain": [
+      [
+        0,
+        0
+      ],
+      [
+        0.25,
+        1
+      ],
+      [
+        18,
+        0.77
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        34,
+        0.74
+      ],
+      [
+        36.15,
+        0.095
+      ],
+      [
+        41,
+        0.095
+      ],
+      [
+        43,
+        0.24
+      ],
+      [
+        52,
+        0.24
+      ],
+      [
+        54.5,
+        0.085
+      ],
+      [
+        59.333333333333336,
+        0
+      ]
+    ]
+  },
+  "effects": [
+    {
+      "at": 0.57,
+      "file": "../too-big-to-fire/sounds/SFX/386_newspaper_falling_to_the_floor.mp3",
+      "peak_db": -28,
+      "seconds": 0.32
+    },
+    {
+      "at": 2.26,
+      "file": "../too-big-to-fire/sounds/SFX/2364_hard_pop_click.mp3",
+      "peak_db": -27,
+      "seconds": 0.08
+    },
+    {
+      "at": 3.18,
+      "file": "../too-big-to-fire/sounds/SFX/1490_fast_whoosh_transition.mp3",
+      "peak_db": -24,
+      "seconds": 0.19
+    },
+    {
+      "at": 5.96,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -28,
+      "seconds": 0.52
+    },
+    {
+      "at": 7.92,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -33,
+      "seconds": 0.11
+    },
+    {
+      "at": 8.34,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -35,
+      "seconds": 0.12
+    },
+    {
+      "at": 10.02,
+      "file": "../too-big-to-fire/sounds/SFX/2842_door_key_in_door_lock.mp3",
+      "peak_db": -27,
+      "seconds": 0.23
+    },
+    {
+      "at": 10.34,
+      "file": "../too-big-to-fire/sounds/SFX/1523_heavy_sliding_door.mp3",
+      "peak_db": -30,
+      "seconds": 0.43
+    },
+    {
+      "at": 11.57,
+      "file": "../too-big-to-fire/sounds/SFX/1489_air_woosh.mp3",
+      "peak_db": -31,
+      "seconds": 0.38
+    },
+    {
+      "at": 12.6,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -28,
+      "seconds": 0.45
+    },
+    {
+      "at": 15.45,
+      "file": "../too-big-to-fire/sounds/SFX/2364_hard_pop_click.mp3",
+      "peak_db": -32,
+      "seconds": 0.08
+    },
+    {
+      "at": 18.02,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -25,
+      "seconds": 0.5
+    },
+    {
+      "at": 20.55,
+      "file": "../too-big-to-fire/sounds/SFX/386_newspaper_falling_to_the_floor.mp3",
+      "peak_db": -28,
+      "seconds": 0.26
+    },
+    {
+      "at": 22.27,
+      "file": "../too-big-to-fire/sounds/SFX/2359_silly_pop_cluster.mp3",
+      "peak_db": -31,
+      "seconds": 0.38
+    },
+    {
+      "at": 24.98,
+      "file": "../too-big-to-fire/sounds/SFX/2858_gear_metallic_lock_sound.mp3",
+      "peak_db": -28,
+      "seconds": 0.35
+    },
+    {
+      "at": 25.39,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -26,
+      "seconds": 0.16
+    },
+    {
+      "at": 26.58,
+      "file": "../too-big-to-fire/sounds/SFX/2364_hard_pop_click.mp3",
+      "peak_db": -28,
+      "seconds": 0.1
+    },
+    {
+      "at": 27.55,
+      "file": "../too-big-to-fire/sounds/SFX/2876_funny_fail_low_tone.mp3",
+      "peak_db": -34,
+      "seconds": 0.35
+    },
+    {
+      "at": 29.12,
+      "file": "../too-big-to-fire/sounds/SFX/2364_hard_pop_click.mp3",
+      "peak_db": -29,
+      "seconds": 0.16
+    },
+    {
+      "at": 30.63,
+      "file": "../too-big-to-fire/sounds/SFX/386_newspaper_falling_to_the_floor.mp3",
+      "peak_db": -33,
+      "seconds": 0.26
+    },
+    {
+      "at": 31.65,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -27,
+      "seconds": 0.14
+    },
+    {
+      "at": 34.49,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -29,
+      "seconds": 0.54
+    },
+    {
+      "at": 36.13,
+      "file": "../too-big-to-fire/sounds/SFX/1489_air_woosh.mp3",
+      "peak_db": -32,
+      "seconds": 0.35
+    },
+    {
+      "at": 37.61,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -31,
+      "seconds": 0.18
+    },
+    {
+      "at": 39.21,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -31,
+      "seconds": 0.57
+    },
+    {
+      "at": 40.36,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -34,
+      "seconds": 0.17
+    },
+    {
+      "at": 41.51,
+      "file": "../too-big-to-fire/sounds/SFX/2364_hard_pop_click.mp3",
+      "peak_db": -35,
+      "seconds": 0.09
+    },
+    {
+      "at": 43.57,
+      "file": "../too-big-to-fire/sounds/SFX/386_newspaper_falling_to_the_floor.mp3",
+      "peak_db": -28,
+      "seconds": 0.33
+    },
+    {
+      "at": 46.16,
+      "file": "../too-big-to-fire/sounds/SFX/2364_hard_pop_click.mp3",
+      "peak_db": -31,
+      "seconds": 0.11
+    },
+    {
+      "at": 48.43,
+      "file": "../too-big-to-fire/sounds/SFX/1523_heavy_sliding_door.mp3",
+      "peak_db": -31,
+      "seconds": 0.32
+    },
+    {
+      "at": 51.37,
+      "file": "../too-big-to-fire/sounds/SFX/386_newspaper_falling_to_the_floor.mp3",
+      "peak_db": -29,
+      "seconds": 0.31
+    },
+    {
+      "at": 53.21,
+      "file": "../too-big-to-fire/sounds/SFX/2182_wood_hard_hit.mp3",
+      "peak_db": -32,
+      "seconds": 0.2
+    },
+    {
+      "at": 55.76,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -23,
+      "seconds": 1.35
+    },
+    {
+      "at": 57.34,
+      "file": "../too-big-to-fire/sounds/SFX/1046_bell_tick_tock_timer.mp3",
+      "peak_db": -26,
+      "seconds": 1.08
+    }
+  ]
+}
