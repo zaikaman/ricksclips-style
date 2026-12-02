@@ -1,0 +1,208 @@
+{
+  "music": {
+    "file": "Raw/foley/original plucked score.wav",
+    "level_db": -30.5,
+    "gain": [
+      [
+        0,
+        0
+      ],
+      [
+        0.3,
+        0.93
+      ],
+      [
+        8.9,
+        1
+      ],
+      [
+        10.65,
+        0.38
+      ],
+      [
+        12.15,
+        0.29
+      ],
+      [
+        13.38,
+        0.86
+      ],
+      [
+        23.95,
+        0.94
+      ],
+      [
+        26.75,
+        0.7
+      ],
+      [
+        32.9,
+        0.88
+      ],
+      [
+        35.47,
+        0.4
+      ],
+      [
+        36.35,
+        0.32
+      ],
+      [
+        38.03,
+        0.75
+      ],
+      [
+        42.18,
+        1.05
+      ],
+      [
+        44.64,
+        0.75
+      ],
+      [
+        45.266,
+        0
+      ]
+    ]
+  },
+  "effects": [
+    {
+      "file": "Raw/foley/shingle.wav",
+      "at": 0.28,
+      "seconds": 0.62,
+      "peak_db": -20
+    },
+    {
+      "file": "Raw/foley/open sea.wav",
+      "at": 1.31,
+      "seconds": 2.72,
+      "peak_db": -24
+    },
+    {
+      "file": "Raw/foley/steel slide.wav",
+      "at": 2.63,
+      "seconds": 1.31,
+      "peak_db": -21
+    },
+    {
+      "file": "Raw/foley/shingle.wav",
+      "at": 5.87,
+      "seconds": 0.62,
+      "peak_db": -22
+    },
+    {
+      "file": "Raw/foley/open sea.wav",
+      "at": 7.57,
+      "seconds": 5.72,
+      "peak_db": -22
+    },
+    {
+      "file": "Raw/foley/steel slide.wav",
+      "at": 10.52,
+      "seconds": 1.31,
+      "peak_db": -17.5
+    },
+    {
+      "file": "Raw/foley/freight splash.wav",
+      "at": 12.22,
+      "seconds": 1.15,
+      "peak_db": -14
+    },
+    {
+      "file": "Raw/foley/underwater movement.wav",
+      "at": 13.02,
+      "seconds": 5.5,
+      "peak_db": -25
+    },
+    {
+      "file": "Raw/foley/small bubbles.wav",
+      "at": 16.23,
+      "seconds": 0.59,
+      "peak_db": -26
+    },
+    {
+      "file": "Raw/foley/small bubbles.wav",
+      "at": 17.62,
+      "seconds": 0.59,
+      "peak_db": -25
+    },
+    {
+      "file": "Raw/foley/small bubbles.wav",
+      "at": 19.6,
+      "seconds": 0.59,
+      "peak_db": -27
+    },
+    {
+      "file": "Raw/foley/underwater movement.wav",
+      "at": 20.1,
+      "seconds": 4.29,
+      "peak_db": -27
+    },
+    {
+      "file": "Raw/foley/shore runoff.wav",
+      "at": 24.17,
+      "seconds": 4.1,
+      "peak_db": -25
+    },
+    {
+      "file": "Raw/foley/paper rustle.wav",
+      "at": 27.82,
+      "seconds": 0.47,
+      "peak_db": -23
+    },
+    {
+      "file": "Raw/foley/paper rustle.wav",
+      "at": 28.89,
+      "seconds": 0.43,
+      "peak_db": -25
+    },
+    {
+      "file": "Raw/foley/small plastic tap.wav",
+      "at": 29.66,
+      "seconds": 0.24,
+      "peak_db": -23
+    },
+    {
+      "file": "Raw/foley/small plastic tap.wav",
+      "at": 30.79,
+      "seconds": 0.24,
+      "peak_db": -24
+    },
+    {
+      "file": "Raw/foley/small plastic tap.wav",
+      "at": 31.9,
+      "seconds": 0.24,
+      "peak_db": -25
+    },
+    {
+      "file": "Raw/foley/shingle.wav",
+      "at": 34.06,
+      "seconds": 0.57,
+      "peak_db": -17.5
+    },
+    {
+      "file": "Raw/foley/shingle.wav",
+      "at": 34.82,
+      "seconds": 0.41,
+      "peak_db": -20
+    },
+    {
+      "file": "Raw/foley/small plastic tap.wav",
+      "at": 36.34,
+      "seconds": 0.29,
+      "peak_db": -21
+    },
+    {
+      "file": "Raw/foley/small plastic tap.wav",
+      "at": 37.33,
+      "seconds": 0.22,
+      "peak_db": -25
+    },
+    {
+      "file": "Raw/foley/walnut frame settles.wav",
+      "at": 44.09,
+      "seconds": 0.31,
+      "peak_db": -23
+    }
+  ]
+}

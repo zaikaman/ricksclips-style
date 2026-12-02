@@ -226,17 +226,27 @@ const PROPS = {
 
 // ---------- the character ----------
 // o: { kid, top, pants, shoes, outfit, tie, shirt, trim, hat, hatCol, band, hair, hairStyle, glasses, beard, moustache, goatee, backpack, sash, print, patch, laurel }
-// opts: { pose: "stand"|"sit", expr, look, L, R, propL, propR, lean, headTilt, flip }
+// opts: { pose: "stand"|"sit"|"crouch", expr, look, L, R, propL, propR, lean, headTilt, flip }
 const rickBody = (g, o, opts = {}) => {
   const { pose = "stand", expr = "neutral", look = 0, L = "hang", R = "hang", propL = null, propR = null, headTilt = 0, weight = 1 } = opts;
   const kid = !!o.kid, BW = kid ? 62 : 66, BH = kid ? 170 : 225, LL = kid ? 175 : 255;
-  const bodyBot = pose === "sit" ? 0 : -LL, bodyTop = bodyBot - BH;
+  const bodyBot = pose === "sit" ? 0 : -LL * (pose === "crouch" ? 0.38 : 1);
+  const bodyTop = bodyBot - BH;
   const hcy = bodyTop - 92 + 30 + (opts.headDrop ?? 0), hcx = opts.headShift ?? 0;
   const legCol = FC, limb = 11.5 * weight;
   const b = { cx: 0, x0: -BW, x1: BW, y0: bodyTop, y1: bodyBot, w: 2 * BW, h: BH };
   // legs
   if (pose === "sit") {
     for (const s of [-1, 1]) { const hx = s * 22, kx = s * 30, ky = bodyBot + 8, fy = bodyBot + LL * 0.66; limbStroke(g, qc([hx, bodyBot - 10], [kx + s * 2, ky - 4], [kx, ky + 6], 6), limb, limb, legCol); limbStroke(g, qc([kx, ky + 6], [kx + s * 4, (ky + fy) / 2], [kx + s * 2, fy], 10), limb, limb * 0.92, legCol); ell(g, kx + s * 12, fy + 2, 19 * weight, 9.5 * weight, o.shoes ?? FC, 0); }
+  } else if (pose === "crouch") {
+    for (const side of [-1, 1]) {
+      const hip = [side * 26, bodyBot - 13];
+      const knee = [side * 81, bodyBot + 15];
+      const ankle = [side * 63, -7];
+      limbStroke(g, qc(hip, [side * 59, bodyBot - 29], knee, 8), limb, limb, legCol);
+      limbStroke(g, qc(knee, [side * 79, -29], ankle, 8), limb, limb * 0.90, legCol);
+      ell(g, ankle[0] + side * 11, -6, 19 * weight, 9.5 * weight, o.shoes ?? FC, 0);
+    }
   } else {
     for (const s of [-1, 1]) { const ph = opts.walk == null ? 0 : Math.sin(2 * Math.PI * (opts.walk + (s > 0 ? 0.5 : 0))), up = Math.max(0, ph) * 34, sw = ph * 10;
       let travel = sw, lift = up;

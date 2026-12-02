@@ -1,6 +1,6 @@
 # The X video quality benchmark
 
-The [approved Japan office Short](11_PUSH_OUT_ROOM_STANDARD.md) is the current kit benchmark. Use this study to compare its staging and pacing with the X reference.
+The [LEGO Octopus production standard](12_LEGO_OCTOPUS_STANDARD.md) is the current starting point. This study compares the X mine reference with earlier kit projects. It also informed the [Japan office staging study](11_PUSH_OUT_ROOM_STANDARD.md).
 
 
 The supplied 61.16-second video is Caesar’s gold-mine short. Caesar describes using Claude for scripts and production code, Canvas for pose cards, Three.js for planning, Blender EEVEE for rendering, ElevenLabs and Whisper for narration and timing, and FFmpeg for assembly. The kit in this workspace already credits the same creator and uses the same basic 2.5D architecture. The post establishes the reported process. The MP4 and article leave the original scene files, exact lighting values, and revision history unknown. [Creator’s post](https://x.com/caesarscales/status/2125632809008250970) · [Creator’s workflow article](https://nitter.gq/caesarscales/article/2125199782557991411)

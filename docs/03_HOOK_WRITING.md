@@ -29,3 +29,5 @@ second visual beat** (a reveal, impact, glow or follow-the-object). Ricks exampl
 - a scientist shoves a man off a tower and the camera falls with him
 - the ticket close-up on "had won a million" while the cashier's face goes shocked
 Never open on an establishing shot, an empty set or a slow push.
+
+In the [approved LEGO Octopus cut](12_LEGO_OCTOPUS_STANDARD.md), a glove reaches across wet rocks toward a tiny black toy in the first frame. At 1.40 seconds the edit cuts to the cargo ship rolling. The two shots give the opening a clear object and an immediate change of scale. For a new story, check that the subject and opening event read on a phone with the sound off, then preview them with the chosen narration.

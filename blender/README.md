@@ -1,6 +1,6 @@
 # Blender stage (steps 6-7): real 3D sets, rendered with EEVEE on your GPU
 
-For new Shorts, start with the [approved production standard](../docs/11_PUSH_OUT_ROOM_STANDARD.md) and [cinematic Blender workflow](../docs/09_CINEMATIC_BLENDER.md). The example below is the browser-driven stage and remains available as a render test.
+For new Shorts, start with the [approved production standard](../docs/12_LEGO_OCTOPUS_STANDARD.md) and [cinematic Blender workflow](../docs/09_CINEMATIC_BLENDER.md). The example below is the browser-driven stage and remains available as a render test.
 
 The browser engine plans every frame (camera path, where each character stands, which pose card it shows).
 Blender builds the world from simple shapes with toon materials and an ink outline, drops the 2D character cards

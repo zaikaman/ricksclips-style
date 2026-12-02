@@ -1,6 +1,6 @@
 # Lessons (read before every video)
 
-For cinematic Blender, start with the [approved Japan office Short and production standard](11_PUSH_OUT_ROOM_STANDARD.md). Key gaze, expression and the gesture across separate moments, stagger walk phases and check support, closest clearance and release in consecutive frames. The numeric motion thresholds below belong to the original web workflow.
+For cinematic Blender, start with the [approved LEGO Octopus Short and production standard](12_LEGO_OCTOPUS_STANDARD.md). Key gaze, expression and the gesture across separate moments, stagger walk phases and check support, closest clearance and release in consecutive frames. The numeric motion thresholds below belong to the original web workflow.
 
 
 Every mistake that has already happened once, so it never happens twice.

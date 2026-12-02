@@ -49,7 +49,7 @@ def main():
     print(f"Created {project}")
     if not args.web:
         print(f"Render the calibration scene: python blender/cinematic/render.py projects/{args.slug} review --calibration")
-        print("Plan the hero action in shot-plan.md. Use docs/11_PUSH_OUT_ROOM_STANDARD.md for the approved worked example.")
+        print("Map the hook, action beats and payoff in shot-plan.md. Use docs/12_LEGO_OCTOPUS_STANDARD.md for the approved worked example.")
 
 
 if __name__ == "__main__":

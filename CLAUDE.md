@@ -1,6 +1,6 @@
 # Working in this repo (instructions for Claude)
 
-For new cinematic Shorts, use [the approved Japan office Short and production standard](docs/11_PUSH_OUT_ROOM_STANDARD.md), [the Blender workflow](docs/09_CINEMATIC_BLENDER.md), and `python tools/new_project.py <slug>`. Follow the common production instructions in [AGENTS.md](AGENTS.md). Use the selected reference when comparing motion.
+For new cinematic Shorts, use [the approved LEGO Octopus Short and production standard](docs/12_LEGO_OCTOPUS_STANDARD.md), [the Blender workflow](docs/09_CINEMATIC_BLENDER.md), and `python tools/new_project.py <slug>`. Follow the common production instructions in [AGENTS.md](AGENTS.md). Use the selected reference when comparing motion.
 
 The instructions below apply to the original web pipeline. Use `--web` to scaffold it.
 

@@ -1,6 +1,6 @@
-# Production standard for new Shorts
+# Japan office Short staging study
 
-Use the revised cut of *The Job Where You're Paid to Do Nothing* as the kit’s default cinematic benchmark. It is a 59.333-second, 1080 × 1920 Blender short at 30 fps with the approved narration. The [X study](10_X_VIDEO_QUALITY.md) remains a comparison for pacing, depth and motivated camera movement. For each new project, use the supplied visual reference where available and design original characters, environments and story actions.
+The revised cut of *The Job Where You're Paid to Do Nothing* is a secondary reference for object handoffs, doorway staging and held reactions. The Japan master is a 59.333-second, 1080 × 1920 Blender short at 30 fps with the approved narration. Start new projects with the [LEGO Octopus production standard](12_LEGO_OCTOPUS_STANDARD.md). The [X study](10_X_VIDEO_QUALITY.md) remains a comparison for pacing, depth and motivated camera movement. For each new project, use the supplied visual reference where available and design original characters, environments and story actions.
 
 [Watch or download the bundled visual reference](../reference/japan-office/approved-visual-reference.mp4). It preserves the full edit at 720 × 1280 and 30 fps, including the captions. Follow the beats below with the matching scene files open.
 

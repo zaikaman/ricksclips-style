@@ -39,6 +39,7 @@ out/
 *.ogg
 *.mp4
 !/reference/japan-office/approved-visual-reference.mp4
+!/reference/lego-octopus/approved-visual-reference.mp4
 *.mov
 *.mkv
 *.webm

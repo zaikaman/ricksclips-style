@@ -4,6 +4,15 @@ Scripts are written fresh for every video, from scratch. **Never** reuse a scrip
 same topic: popular stories get copied by dozens of AI-slop channels with near-identical scripts. Use the hook bible
 (docs/03_HOOK_WRITING.md) for every opening.
 
+## Write a cinematic Short
+
+Use the [LEGO Octopus standard](12_LEGO_OCTOPUS_STANDARD.md) to choose a story with an opening event, several visible developments, and a final image. Try the title and the opening together. The LEGO title names one tiny object and a 29-year mystery. The opening shows the object first and the ship next.
+
+1. Write the first line against a clear action in frame zero. Decide what the viewer sees change next. Give them enough context to follow the action and a question the story can answer.
+2. Outline the middle in verbs. In the LEGO cut, the ship rolls, a container slides and drops, the contents drift, the tide recedes, and Adam picks up different finds. If a clause gives context, put it over an action or set detail that helps explain it. Move into a new angle or scale each time it gives the viewer a clearer piece of the story.
+3. Pay off the opening with a physical result or reaction. Drop a line if the picture already delivers it. Keep any discussion prompt in the pinned comment so the narration can end on the payoff.
+4. Use inline ElevenLabs performance tags. Give a surprising action a short line, and make room for the reaction when it needs it. The 134-word LEGO script runs 45.267 seconds with the supplied take. Use the chosen take to set the actual timing.
+
 ## The Ricks formula (from the style study)
 
 Channel pivot: 15 s joke skits → **40–65 s narrated story explainers**. Top: Ancient Jar That Warned an Empire (32M),
@@ -33,7 +42,7 @@ Why Perfect Railroads Don't Work (24M), Job Nobody Wants in Japan (16M), Why Sai
 - Ending: a physical image that calls back to the hook ("…by the time it spells out 9, nobody's laughing anymore.").
 - **Write for the camera**: every clause must be actable (a verb the character can do, or a thing the camera can show). Abstract sentences can't be animated, so they make dead frames.
 
-## Idea and title test (docs/07 S1: this decides 4M vs 32M)
+## Idea and title patterns from the style study
 - His craft is constant; topic and title decide the scale. Flops: "The Science Behind Slot Machines" (123K), "How Painkillers Actually Work" (309K).
   Hits: "The Ancient Jar That Warned an Empire" (32M), "Why Perfect Railroads Don't Work" (27M), "The Job Nobody Wants in Japan" (17M).
 - **Never an explainer.** Every video is a story: a person, a trick, a twist. A money topic as an explainer flopped; money topics as stories hit.

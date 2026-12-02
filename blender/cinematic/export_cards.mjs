@@ -80,7 +80,7 @@ try {
         g.scale(1.76,1.76);
         const hands={};
         rick(g,cast[who],{
-          pose:seated?'sit':'stand',
+          pose:options.pose ?? (seated?'sit':'stand'),
           expr:stop && t>.56?stop:expr,
           L:blend(l,L),
           R:blend(r,R),

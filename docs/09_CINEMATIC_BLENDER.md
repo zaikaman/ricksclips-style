@@ -1,6 +1,6 @@
 # Textured Blender workflow for future Shorts
 
-Use this workflow with the [approved Japan office Short and production standard](11_PUSH_OUT_ROOM_STANDARD.md). The timestamped examples show how the finished cut connects performance, set, camera and sound.
+Use this workflow with the [approved LEGO Octopus Short and production standard](12_LEGO_OCTOPUS_STANDARD.md). The timestamped examples show how the finished cut connects performance, set, camera and sound.
 
 ## Start a new short
 
@@ -15,7 +15,7 @@ python blender/cinematic/render.py projects/my-video review --calibration
 
 The starter's silent 36-frame calibration shot checks the renderer. For production, send the user the script with inline ElevenLabs performance tags such as `[excited]`, `[sarcastic]`, and `[curious]`. Ask them to upload their downloaded take and wait for it before timing or rendering the video. If the user has already uploaded the chosen take, use it directly.
 
-Use `shot-plan.md` to plan the hero action before building the other shots. Use the [approved scene walkthrough](11_PUSH_OUT_ROOM_STANDARD.md#watch-these-beats-before-staging) to locate the matching code. The [X video comparison](10_X_VIDEO_QUALITY.md) provides a second reference for visual depth and pacing.
+Use `shot-plan.md` to map the opening, physical story beats and payoff, then plan the hardest interaction before building the other shots. Use the [LEGO scene walkthrough](12_LEGO_OCTOPUS_STANDARD.md#watch-these-beats-before-staging) to locate the matching code. The [Japan office study](11_PUSH_OUT_ROOM_STANDARD.md) and [X video comparison](10_X_VIDEO_QUALITY.md) have additional examples of staging, depth and pacing.
 
 | Input | What to put there |
 | --- | --- |
@@ -65,7 +65,7 @@ For close reactions, set `acted: true` on the cast design and add an `acting` ar
 
 For movement across the floor, set `walk: true` and tune `plantedWalk` in the cast bank. Drive the bank with `walk_actor`. Set a different phase or onset for each character and review the planted part of the step against the floor. The helper moves along a straight path. Stage turns separately.
 
-The Japan office project uses a downward glance, a blink, and a lifted hand as the transfer folder lands. In the missing-chair beat, the worker turns toward the seat before the camera follows. Review both moments with the prop or other character still in frame so the viewer can see what prompted the reaction. [Cast banks](../projects/japans-push-out-room/Blender/cast.mjs) · [Timed blocking](../projects/japans-push-out-room/Blender/timeline.py)
+In the LEGO pickup, the search and discovery banks give Adam separate gaze, blink and expression keys. The `pose: "crouch"` bank keeps his feet near the ground for the reach. A detached 3D arm connects the shoulder anchor to the moving glove. The camera keeps the octopus visible as it rises to Adam’s reaction. [Cast banks](../projects/lego-octopus-lost-at-sea/Blender/cast.mjs) · [Timed blocking](../projects/lego-octopus-lost-at-sea/Blender/timeline.py)
 
 ## Stage a moving reveal
 
@@ -96,14 +96,14 @@ haze_spot(room,'Pool from hanging lamp',(-.4,2.44,.5),(-.17,.5,.8),
 
 ## Quality check before final render
 
-Use the approved Japan office cut and the user’s current reference to judge the look. Start with the shot where contact is hardest to sell. Build its main set, lighting, and physical action before filling out the other shots. For each beat, identify what supports the object, what moves it, and what the camera must show. Keep these answers in the scene and action code so the next edit can follow them.
+Use the approved LEGO Octopus cut and the user’s current reference to judge the look and pacing. Start with the shot where contact is hardest to sell. Build its main set, lighting, and physical action before filling out the other shots. For each beat, identify what supports the object, what moves it, and what the camera must show. Keep these answers in the scene and action code so the next edit can follow them.
 
 | Check in the shot | Ready for final render |
 | --- | --- |
 | Set and props | Build at a consistent scale. Set the bottom of each prop at the support height and leave clearance around it. Check dish rims, paper corners, cabinet faces, feet, chairs, and cutlery from the widest and closest cameras. Where a door opens, model the cavity, hinge, and swept space. |
-| Contact and motion | Check approach, first contact, travel, and release at speed. The hand reaches the handle before the prop moves and stays with it while it is carried. Route the wrist and arm around the prop. Allow space for a lid’s low edge or a door’s outer edge throughout its arc. Keep a supporting foot fixed during a step. |
+| Contact and motion | Check approach, first contact, travel, and release at speed. The hand reaches the handle before the prop moves and stays with it while it is carried. Route the wrist and arm around the prop. Allow space for a lid’s low edge or a door’s outer edge throughout its arc. Check the actor’s hands, legs and body against the table, chair and surrounding set across the motion. Keep a supporting foot fixed during a step. |
 | Lighting and framing | Build around a practical light with softer fill. Keep contact shadows legible and foreground edges textured. Use the camera move to reveal the action. Keep faces, handles, labels, and the payoff legible in the vertical crop and clear of captions. |
-| Edit and sound | Establish the claim early, give each beat a readable action or reaction, and hold enough of the payoff for it to register. Play the supplied ElevenLabs take with the edit and check cuts and captions against it. Check interim frames for ghosting after retiming. |
+| Edit and sound | Open on a readable action and introduce a second visual development early. Give each change in framing a story purpose. Hold the payoff long enough to register and check that captions leave the prop and face readable. Play the supplied ElevenLabs take with the edit and check cuts and captions against it. Check interim frames for ghosting after retiming. |
 
 At 30 fps, write action markers as seconds and a short label in `timeline.py`. For example, `REVIEW_TIMES = [(3.2, 'Hand grips lid'), (3.8, 'Lid clears plate'), (12.1, 'Door reaches stop')]`. The runner samples four frames before and after each marker as well as the marker itself. Review shows the start, middle, and end of every shot, the interior camera keys, and any marked camera accents. Open the full review JPEG for a close look.
 
@@ -151,9 +151,9 @@ Export the drawn character poses and their hand positions together. The stage pr
 
 When an action reaches across the depth of a set, export the shoulder anchor with `detachedArm: 'L'` or `'R'` in the cast action. Create the 3D arm with `reaching_arm(set_parent)` and keep its root, the first tuple item, in `MOVING_OBJECTS`. In `attached_props`, pose it with `pose_reaching_arm(rig, hands[actor_index, 'shoulder'], grip, elbow_bend)`. Position `grip` from the prop's actual handle in set space and choose an elbow offset that keeps the limb clear throughout the motion. Hide the rig in beats where the character's arms are drawn on the card.
 
-Use the [Japan project source](11_PUSH_OUT_ROOM_STANDARD.md#watch-these-beats-before-staging) for the primary examples. The Dulwich source also has useful worked layouts. In `world.py`, follow `table3` and `dinner_table` for furniture and supported objects, `silver_cover` for a centered handle and rim, and `mic3` for a hinged housing with room inside. In `timeline.py`, follow `attached_props` for the cover, phone, and door. Reuse the construction and contact mechanics for original story assets.
+Use the [LEGO project source](12_LEGO_OCTOPUS_STANDARD.md#watch-these-beats-before-staging) for grounded pickups, visible prop travel and a moving camera reveal. See the [Japan office project](11_PUSH_OUT_ROOM_STANDARD.md#watch-these-beats-before-staging) for the folder transfer and doorway. The Dulwich source has worked layouts for tables and appliances. In `world.py`, follow `table3` and `dinner_table` for furniture and supported objects, `silver_cover` for a centered handle and rim, and `mic3` for a hinged housing with room inside. In `timeline.py`, follow `attached_props` for the cover, phone, and door. Reuse the construction and contact mechanics for original story assets.
 
-Change the shot when the place, action, or point of view changes. The 61.16-second X reference averaged 1.75 seconds between detected composition changes and contained 9 detected hard cuts. Its average moving area was 34.1% and the longest still stretch was 0.43 seconds. Review the animation and cut points by eye even when optical flow is close.
+Change the shot when the place, action or point of view changes. The 45.267-second LEGO master averaged 1.81 seconds between detected composition changes, with 29% estimated moving area. Use the motion report to locate quiet stretches, then watch them to see whether the viewer has something new to follow or a payoff worth holding. The shot count and detector counts measure different things.
 
 For a quick prop reveal inside a longer camera move, use the stage's camera accent hook. Push toward the actual model on the corresponding narration, drift through the close-up, and pull back to the main path. This keeps the screen, plate, or control readable without adding a cut to every beat.
 

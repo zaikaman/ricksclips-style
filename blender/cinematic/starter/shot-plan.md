@@ -1,27 +1,35 @@
 # Shot plan
 
-Use the [approved Japan office Short](../../docs/11_PUSH_OUT_ROOM_STANDARD.md) to study the folder handoff at 0.0–2.1 s and the empty-chair reveal at 35.9–40.1 s. Write down the corresponding beat in your own story and the time of the chosen narration cue.
+Watch the [approved LEGO Octopus Short](../../docs/12_LEGO_OCTOPUS_STANDARD.md#watch-these-beats-before-staging). Compare the pebble and ship at the opening, the container's slide and drop, and the lift from the rock to Adam's reaction.
 
-## Hero action
+## Premise and opening
 
-| Narration cue and time | Action and visible result | How contact works | Reaction and when it lands | Sound cue |
+| Source and fresh angle | First frame and opening line | Second visual development | Final image |
+| --- | --- | --- | --- |
+| … | … | … | … |
+
+Map the physical beats before sending the tagged script. Add times after the chosen narration arrives.
+
+## Story beats and coverage
+
+| Narration cue and time | What physically changes | What the viewer learns | Camera and reaction | Sound |
 | --- | --- | --- | --- | --- |
-| … | … | Approach → contact → closest clearance → travel → release | … | … |
+| … | … | … | … | … |
 
-Start the hero test once the chosen narration arrives. Use a camera move with the actor and prop in the same geography. Watch the move at speed, then check the critical frames.
+Give each beat a visible result. Alternate wide and close views when the change helps the story. Keep a foreground edge, subject and readable background at different depths. For a longer composition, plan what changes inside the frame. Check the captioned export at phone size.
 
-## Coverage
+## Hardest interaction
 
-| Time | New fact for the viewer | First → middle → last composition | Near / subject / far | Key light and shadow | Cut or camera move and why |
-| --- | --- | --- | --- | --- | --- |
-| … | … | … | … | … | … |
+| Narration cue and time | Start and end support | Closest clearance | What stays visible in motion |
+| --- | --- | --- | --- |
+| … | … | … | … |
 
-Use the actual object or reaction as the center of the composition. Map the largest changes in shot scale first. Find a frame where the setup, action and reaction are readable together. Review the captioned export on a phone-sized crop.
+Build this action first. Mark approach, contact, closest clearance, travel, release and landing in `REVIEW_TIMES` where they apply. Check the whole body against surfaces and furniture in both wide and close views. Check feet and reach in consecutive frames and play the action at speed with the chosen mix.
 
 ## Review record
 
 | Time or inclusive frame range | What should be visible | What changed after review |
 | --- | --- | --- |
-| … | First contact, closest clearance, support change or release | … |
+| … | … | … |
 
-Log the last complete cache and the changed frame ranges before a repair. Review the encoded MP4’s shot rows and consecutive contact sheets with the supplied narration.
+Log the last complete cache and the changed frame ranges before a repair. Audit the encoded export and inspect every shot row and consecutive contact sequence.

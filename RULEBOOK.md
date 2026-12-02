@@ -3,13 +3,19 @@
 Distilled from two frame-by-frame passes over 19 Ricks Clips videos (~33,000 frames, all measured), his channel's view data,
 and corrections made along the way. See `docs/07_RICKS_DEEP_STUDY.md` for measurements.
 
-For cinematic Blender projects, follow the [cinematic Blender workflow](docs/09_CINEMATIC_BLENDER.md) and read the [X reference comparison](docs/10_X_VIDEO_QUALITY.md). Use the [approved Japan office cut and production standard](docs/11_PUSH_OUT_ROOM_STANDARD.md) for acting, sets, contact, camera and final review. Use the current visual reference to set the intended edit cadence. Sections A–C offer story and audio guidance. Sections D–I and the checklist at the end document the earlier web pipeline. Keep stories, characters, props, and shots original.
+For cinematic Blender projects, follow the [cinematic Blender workflow](docs/09_CINEMATIC_BLENDER.md) and read the [X reference comparison](docs/10_X_VIDEO_QUALITY.md). Use the [approved LEGO Octopus cut and production standard](docs/12_LEGO_OCTOPUS_STANDARD.md) for topic selection, staging, edit cadence, and final review. For cinematic Shorts, use the LEGO standard for story structure, runtime, and mixing. The numbered recipes below capture the original web workflow. Keep stories, characters, props, and shots original.
 
 For Blender, use the [shot quality checklist](docs/09_CINEMATIC_BLENDER.md#quality-check-before-final-render) before the full render.
 
 ---
 
-## A. IDEA AND TITLE (this decides 4M vs 32M, not the craft)
+## Choosing and scripting a cinematic Short
+
+Start with a person, object or event the audience can recognize quickly, then find the surprising thing that happens to it. Money, loopholes, odd history, and recent discoveries all fit when there is enough action to stage. Before picking a topic, write the first frame, the next visible development, at least a few ways the situation changes, and the final image. Prefer stories with distinct actions and readable reactions across the middle. Confirm the premise and payoff from sources and check existing Shorts for a fresh angle.
+
+Move from hook to escalating action to a visible result. Show the proof early, let the viewer see what changes, and hold the payoff once it is clear. Write only the context the action needs. Use the supplied take to determine the runtime and place each action, caption and sound cue. An occasional quiet beat can give the next change more impact. See the [cinematic script guidance](docs/02_SCRIPT_WRITING.md#write-a-cinematic-short) and [production standard](docs/12_LEGO_OCTOPUS_STANDARD.md).
+
+## A. IDEA AND TITLE
 1. **Never an explainer.** Every video is a STORY: a specific person, a clever trick or loophole, and a twist. ("The Science Behind Slot Machines" got 123K; "Why Cashiers Keep Winning The Lottery" got 8M.)
 2. Stay in the money lane where his hits cluster: cons, gambling, lotteries, betting, heists, loopholes, scams, fortunes. Clever-old-tech and psychology stories are fine as long as they have a person and a trick.
 3. **Title test**: write 3 titles using a hit pattern and pick the most impossible-sounding one. If it could be a school lesson, rewrite it.

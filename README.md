@@ -2,7 +2,7 @@
 
 Made by **@caesarscales** (X). Free and open source.
 
-Make narrated vertical shorts with 2D characters acting inside textured Blender sets. The kit includes the cinematic workflow used for the approved Japan office Short and the original browser-based renderer.
+Make narrated vertical shorts with 2D characters acting inside textured Blender sets. The kit includes the cinematic workflow used for the approved LEGO Octopus Short and the original browser-based renderer.
 
 It's built from a measured, frame-by-frame study of 19 Ricks Clips videos (~33,000 frames) and every lesson learned making
 videos with it. Copy the *style*; write your own stories, scripts, characters and shots.
@@ -21,7 +21,7 @@ videos with it. Copy the *style*; write your own stories, scripts, characters an
 | [docs/08_SET_QUALITY_CELYXI_STUDY.md](docs/08_SET_QUALITY_CELYXI_STUDY.md) | The set-quality bar: why detailed sets read as expensive |
 | [docs/09_CINEMATIC_BLENDER.md](docs/09_CINEMATIC_BLENDER.md) | Textured Blender sets, pose attachments, and reference-based motion review |
 | [docs/10_X_VIDEO_QUALITY.md](docs/10_X_VIDEO_QUALITY.md) | The X reference and the kit’s measured quality comparisons |
-| **[Production standard](docs/11_PUSH_OUT_ROOM_STANDARD.md)** | **The approved visual reference, timestamped examples, source files and delivery checks** |
+| **[Production standard](docs/12_LEGO_OCTOPUS_STANDARD.md)** | **Idea selection, the approved LEGO reference, timestamped examples and delivery checks** |
 
 For Blender, compare motion with `tools/study/qa_motion.py VIDEO --reference REFERENCE` and run `tools/study/audit_cinematic.py PROJECT MP4 --verify-delivery`. The no-reference motion thresholds belong to the earlier web workflow.
 
@@ -45,7 +45,7 @@ python tools/new_project.py my-video
 python blender/cinematic/render.py projects/my-video review --calibration
 ```
 
-The first render is a silent setup check. For production, send the user the tagged ElevenLabs script and ask for their downloaded take. Once it arrives, time the performance and captions to it. Check the difficult interactions with `review` and `proxy --frames` before the full render. The [cinematic Blender workflow](docs/09_CINEMATIC_BLENDER.md) covers the quality checks and how to rerender only the affected shots. The scaffold includes an acted pose-bank example, a shot plan, caption phrases and sound-cue inputs. Use the [approved revised Short and its source](docs/11_PUSH_OUT_ROOM_STANDARD.md) to see how those parts fit together.
+The first render is a silent setup check. For production, send the user the tagged ElevenLabs script and ask for their downloaded take. Once it arrives, time the performance and captions to it. Check the difficult interactions with `review` and `proxy --frames` before the full render. The [cinematic Blender workflow](docs/09_CINEMATIC_BLENDER.md) covers the quality checks and how to rerender only the affected shots. The scaffold includes an acted pose-bank example, a shot plan, caption phrases and sound-cue inputs. Use the [approved LEGO Short and its source](docs/12_LEGO_OCTOPUS_STANDARD.md) to see how those parts fit together. The shot plan starts with the opening image, the actions that advance the story, and the payoff.
 
 ## Quick start for the original web pipeline
 ```bash
@@ -61,7 +61,7 @@ Then the world, story, stills check, mix and the PC render: see docs/04_PIPELINE
 
 For an explicitly requested generation, `tools/tts.py --web` assists with the user's ElevenLabs browser session and `--api --yes` uses an approved API key. Keep any credentials local.
 
-The repository includes a [full-length visual reference for the approved Japan Short](reference/japan-office/approved-visual-reference.mp4). Narration, downloaded sound effects, work files, production exports and third-party study media stay local.
+Watch the [approved LEGO Octopus reference](reference/lego-octopus/approved-visual-reference.mp4) and the [Japan office reference](reference/japan-office/approved-visual-reference.mp4) in the repository. Both are silent playback copies with the original edit and captions. Narration, working audio, and the full production exports stay local.
 Built on the cartoon-short-kit and github.com/mromidev/claude-animated-shorts (MIT).
 
 ## How the original web pipeline makes a video
