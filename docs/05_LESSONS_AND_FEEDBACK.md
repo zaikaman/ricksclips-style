@@ -1,6 +1,10 @@
 # Lessons (read before every video)
 
-For cinematic Blender, start with the [approved LEGO Octopus Short and production standard](12_LEGO_OCTOPUS_STANDARD.md). Key gaze, expression and the gesture across separate moments, stagger walk phases and check support, closest clearance and release in consecutive frames. The numeric motion thresholds below belong to the original web workflow.
+For cinematic Blender, start with the [approved Island With One Rule cut and production standard](14_ISLAND_WITH_ONE_RULE_STANDARD.md). Key gaze, expression and the gesture across separate moments, stagger walk phases and check support, closest clearance and release in consecutive frames. The numeric motion thresholds below belong to the original web workflow.
+
+The first island pass used cone-shaped trees, smooth buildings and simplified water. The approved cut adds irregular pine branches, photo-based materials, weathered construction, modeled boat hardware and a broken wake. Give each new set that level of care, then check the stickmen and their hands against the finished detail at phone size.
+
+The first prison cut repeated front-facing cell and vault views and held gestures too long. The approved recut moves through the corridor, street, and counting office, gives clues separate actions, and cuts from an action to its reaction. Flat cast shading keeps the wardrobe from washing out under bright lights. Look for these issues in the full proxy, even when the individual shots look good in stills.
 
 
 Every mistake that has already happened once, so it never happens twice.

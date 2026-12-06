@@ -50,6 +50,9 @@ def blender_path(explicit):
     if os.name == "nt":
         installed = Path(os.environ.get("ProgramFiles", "C:/Program Files")) / "Blender Foundation"
         candidates = sorted(installed.glob("Blender */blender.exe"), key=lambda p: p.parent.name, reverse=True)
+        portable_root = Path(os.environ.get("LOCALAPPDATA", "")) / "Programs" / "BlenderPortable"
+        if portable_root.is_dir():
+            candidates.extend(sorted(portable_root.glob("**/blender.exe"), key=lambda p: p.parent.name, reverse=True))
         if candidates:
             return str(candidates[0])
     raise ValueError("Blender was not found. Supply --blender with its executable path.")
@@ -125,7 +128,7 @@ def pose_bank(project, raw):
     return data
 
 
-def render(args, project, parts, raw, folder, ranges, count):
+def render(args, project, parts, raw, folder, ranges, count, palette):
     require_program("node")
     if not (KIT / "tools/node_modules/playwright/index.mjs").is_file():
         raise ValueError("Install the kit's pose exporter dependencies once with npm ci --prefix tools.")
@@ -148,7 +151,7 @@ def render(args, project, parts, raw, folder, ranges, count):
             executable, "-b", *graphics, "--python-exit-code", "13", "-P", str(source), "--",
             "--demo", "--cinematic", "--batch-static", "--data", str(data), "--out", str(folder),
             "--total-frames", str(count), "--frames", frames, "--scale", scale, "--samples", samples,
-            *shot_range,
+            "--character-palette", palette, *shot_range,
         ], cwd=project, check=True)
     print(f"Frames: {folder}", flush=True)
 
@@ -337,6 +340,10 @@ def main():
         title = spec.get("title")
         if type(count) is not int or count < 1 or not isinstance(title, str) or not title.strip():
             raise ValueError("Set title and a positive integer frame count in Blender/project.json.")
+        palette = spec.get("character_palette", "lit")
+        if palette not in ("flat", "lit"):
+            raise ValueError('character_palette must be "flat" or "lit".')
+
         if args.calibration and (count != 36 or any(
             (work / name).read_bytes() != (HERE / "starter" / name).read_bytes()
             for name in ("cast.mjs", "world.py", "timeline.py")
@@ -389,7 +396,7 @@ def main():
             if indices is not None and frames_ready(frame_folder,indices):
                 print(f"Cached frames: {frame_folder}", flush=True)
             else:
-                render(args, project, parts, raw, frame_folder, ranges, count)
+                render(args, project, parts, raw, frame_folder, ranges, count, palette)
         if args.mode == "review":
             review_sheets(frame_folder)
         elif args.mode == "proxy":

@@ -3,7 +3,7 @@
 Distilled from two frame-by-frame passes over 19 Ricks Clips videos (~33,000 frames, all measured), his channel's view data,
 and corrections made along the way. See `docs/07_RICKS_DEEP_STUDY.md` for measurements.
 
-For cinematic Blender projects, follow the [cinematic Blender workflow](docs/09_CINEMATIC_BLENDER.md) and read the [X reference comparison](docs/10_X_VIDEO_QUALITY.md). Use the [approved LEGO Octopus cut and production standard](docs/12_LEGO_OCTOPUS_STANDARD.md) for topic selection, staging, edit cadence, and final review. For cinematic Shorts, use the LEGO standard for story structure, runtime, and mixing. The numbered recipes below capture the original web workflow. Keep stories, characters, props, and shots original.
+For cinematic Blender projects, start with the [approved Island With One Rule cut and production standard](docs/14_ISLAND_WITH_ONE_RULE_STANDARD.md), then follow the [cinematic Blender workflow](docs/09_CINEMATIC_BLENDER.md). Use the cinematic guidance below and the Blender delivery audit. Sections A–I and their checklist describe the original web pipeline. Keep stories, characters, props and shots original.
 
 For Blender, use the [shot quality checklist](docs/09_CINEMATIC_BLENDER.md#quality-check-before-final-render) before the full render.
 
@@ -13,7 +13,15 @@ For Blender, use the [shot quality checklist](docs/09_CINEMATIC_BLENDER.md#quali
 
 Start with a person, object or event the audience can recognize quickly, then find the surprising thing that happens to it. Money, loopholes, odd history, and recent discoveries all fit when there is enough action to stage. Before picking a topic, write the first frame, the next visible development, at least a few ways the situation changes, and the final image. Prefer stories with distinct actions and readable reactions across the middle. Confirm the premise and payoff from sources and check existing Shorts for a fresh angle.
 
-Move from hook to escalating action to a visible result. Show the proof early, let the viewer see what changes, and hold the payoff once it is clear. Write only the context the action needs. Use the supplied take to determine the runtime and place each action, caption and sound cue. An occasional quiet beat can give the next change more impact. See the [cinematic script guidance](docs/02_SCRIPT_WRITING.md#write-a-cinematic-short) and [production standard](docs/12_LEGO_OCTOPUS_STANDARD.md).
+Move from hook to escalating action to a visible result. Show the proof early, let the viewer see what changes, and hold the payoff once it is clear. Write only the context the action needs. Use the supplied take to determine the runtime and place each action, caption and sound cue. An occasional quiet beat can give the next change more impact. See the [cinematic script guidance](docs/02_SCRIPT_WRITING.md#write-a-cinematic-short) and [production standard](docs/13_FIVE_MORE_YEARS_STANDARD.md).
+
+## Pace, coverage and cast for cinematic Blender
+
+Start with a visible action and give the viewer new information within about one second. Plan distinct scenes where the story changes location, and pick a different action, subject, angle or scale when revisiting a set. Move the camera through real depth to reveal the answer or the person reacting. Keep cast, props, foreground or light active through longer shots. Use the reference’s roughly 1.4-second cadence as a guide.
+
+Use short, deliberate gestures timed to the narration, then a separate reaction or follow-up. Start with a flat cast palette, clean light faces, saturated costume colors and narrow black limbs with round hands. Use the full moving preview to catch repeated information, idle framing, slow performance, and any contact that looks wrong.
+
+Give the stickmen detailed, realistic surroundings. Build recognizable materials, construction, wear and light around the action. Fill the visible depth with setting-specific details, then compare the tightest and widest views with the island standard. Keep important gestures and props readable through the finished set at phone size.
 
 ## A. IDEA AND TITLE
 1. **Never an explainer.** Every video is a STORY: a specific person, a clever trick or loophole, and a twist. ("The Science Behind Slot Machines" got 123K; "Why Cashiers Keep Winning The Lottery" got 8M.)

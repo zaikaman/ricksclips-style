@@ -125,6 +125,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("project", type=Path)
     parser.add_argument("--out", type=Path, help="Output directory. Defaults to the project's Raw directory.")
+    parser.add_argument("--narration-edit", type=Path,
+                        help="Mix an edited copy of the approved take using its edited word alignment.")
     args = parser.parse_args()
     project = args.project.resolve()
     raw = project / "Raw"
@@ -143,7 +145,7 @@ def main():
         config = read_json(project / "sound-cues.json")
         if not isinstance(config, dict):
             raise ValueError("sound-cues.json must contain a JSON object.")
-        mixed = mix_tracks(source[0], frames, config, project)
+        mixed = mix_tracks(args.narration_edit or source[0], frames, config, project)
         out.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=out) as directory:
             temp = Path(directory)

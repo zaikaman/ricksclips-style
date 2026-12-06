@@ -115,6 +115,52 @@ def matte(name, color, rough=.58, metal=0., coat=0.):
     return m
 
 
+def photo_surface(name, prefix, *, scale=1., turn=0., tint=None, bump=.22, relief=.025):
+    """Project local diffuse, roughness and height maps at a consistent set scale."""
+    prefix = Path(prefix).resolve()
+    key = ('photo_surface', name, prefix, scale, turn, tint, bump, relief)
+    if key in _surface_cache:
+        return _surface_cache[key]
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nodes, links = m.node_tree.nodes, m.node_tree.links
+    shader = nodes.get('Principled BSDF')
+    coordinates = nodes.new('ShaderNodeTexCoord')
+    coordinates.object = ROOT
+    mapping = nodes.new('ShaderNodeMapping')
+    mapping.inputs['Scale'].default_value = (scale,) * 3
+    mapping.inputs['Rotation'].default_value[1] = turn  # The stage uses Y as vertical.
+    links.new(coordinates.outputs['Object'], mapping.inputs['Vector'])
+
+    def texture(suffix, *, data=False):
+        node = nodes.new('ShaderNodeTexImage')
+        path = prefix.with_name(f'{prefix.name}-{suffix}.jpg')
+        node.image = bpy.data.images.load(str(path), check_existing=True)
+        if data:
+            node.image.colorspace_settings.name = 'Non-Color'
+        node.projection = 'BOX'
+        node.projection_blend = .18
+        links.new(mapping.outputs['Vector'], node.inputs['Vector'])
+        return node.outputs['Color']
+
+    color = texture('diffuse')
+    if tint:
+        color_mix = nodes.new('ShaderNodeMixRGB')
+        color_mix.inputs[0].default_value = tint[1]
+        color_mix.inputs[2].default_value = hexc(tint[0])
+        links.new(color, color_mix.inputs[1])
+        color = color_mix.outputs[0]
+    links.new(color, shader.inputs['Base Color'])
+    links.new(texture('rough', data=True), shader.inputs['Roughness'])
+    grain = nodes.new('ShaderNodeBump')
+    grain.inputs['Strength'].default_value = bump
+    grain.inputs['Distance'].default_value = relief
+    links.new(texture('displacement', data=True), grain.inputs['Height'])
+    links.new(grain.outputs['Normal'], shader.inputs['Normal'])
+    _surface_cache[key] = m
+    return m
+
+
 def solid(parent, name, loc, size, mat, *, bevel=.016, turn=(0, 0, 0), ink=0.):
     key = ('solid', size, mat.name, bevel, ink)
     bm = None if key in MESHES else g_rbox(*size, r=bevel, seg=2) if bevel else g_box(*size)
@@ -127,10 +173,10 @@ def round_prop(parent, name, loc, top, bottom, height, mat, *, turn=(0, 0, 0), s
     return obj(name, bm, mat, loc, turn, parent, ink=ink, share=key)
 
 
-def ellipsoid(parent, name, loc, radii, mat, *, turn=(0, 0, 0), resolution=(12, 8)):
-    key = ('ellipsoid', mat.name, resolution)
+def ellipsoid(parent, name, loc, radii, mat, *, turn=(0, 0, 0), resolution=(12, 8), ink=0.):
+    key = ('ellipsoid', mat.name, resolution, ink)
     bm = None if key in MESHES else g_sphere(1, *resolution)
-    o = obj(name, bm, mat, loc, turn, parent, ink=0, share=key, smooth=True)
+    o = obj(name, bm, mat, loc, turn, parent, ink=ink, share=key, smooth=True)
     o.scale = radii
     return o
 
@@ -142,6 +188,40 @@ def rod(parent, name, start, end, radius, mat, segments=10):
     mesh.rotation_mode = 'QUATERNION'
     mesh.rotation_quaternion = direction.to_track_quat('Y', 'Z')
     return mesh
+
+
+def stick_arm(parent, name):
+    """Build the Five More Years ink limb and hand for a detached pose-card shoulder."""
+    root = grp(name, parent=parent)
+    stroke = bpy.data.curves.new(name, 'CURVE')
+    stroke.dimensions = '3D'
+    stroke.bevel_depth = .019
+    stroke.bevel_resolution = 3
+    stroke.use_fill_caps = True
+    points = stroke.splines.new('POLY').points
+    points.add(12)
+    for index, point in enumerate(points):
+        point.co = (0, index / 12, 0, 1)
+        point.radius = 1 - .1 * index / 12
+    stroke.materials.append(mat_emit('#2e211d', .98))
+    arm = bpy.data.objects.new(name + ' stroke', stroke)
+    S.collection.objects.link(arm)
+    arm.parent = root
+    hand = ellipsoid(root, name + ' hand', (0, 0, 0), (.035, .028, .035),
+                     mat_emit('#2b1f1c', .98))
+    return root, points, hand
+
+
+def pose_stick_arm(rig, shoulder, palm, elbow_offset):
+    """Bend the line through depth while preserving shoulder and palm contact."""
+    _, points, hand = rig
+    control = shoulder.lerp(palm, .48) + 2 * Vector(elbow_offset)
+    for index, point in enumerate(points):
+        amount = index / (len(points) - 1)
+        position = shoulder.lerp(control, amount).lerp(control.lerp(palm, amount), amount)
+        point.co = (*position, 1)
+    hand.location = palm
+
 
 
 def typography(parent, name, value, loc, max_width, size, mat, *, font=None,
@@ -325,3 +405,60 @@ def pose_reaching_arm(rig, shoulder, grip, elbow_bend):
     for point, position in zip(spline.bezier_points,(shoulder,elbow,grip)):
         point.co=position
     hand.location=grip
+
+
+def image_surface(name, image_path, *, repeat=(1, 1), rough=.62, bump=.03, emit=0., alpha=False):
+    """Load a PNG/JPG texture into a Principled material with optional bump, glow, or alpha."""
+    key = ('image_surface', name, str(image_path), repeat, rough, bump, emit, alpha)
+    if key in _surface_cache:
+        return _surface_cache[key]
+    resolved = Path(image_path)
+    if not resolved.is_file():
+        candidate = Path('Blender') / image_path
+        if candidate.is_file():
+            resolved = candidate
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    n, links = m.node_tree.nodes, m.node_tree.links
+    bsdf = n.get('Principled BSDF')
+    bsdf.inputs['Roughness'].default_value = rough
+    tex = n.new('ShaderNodeTexImage')
+    tex.image = bpy.data.images.load(str(resolved.resolve()), check_existing=True)
+    tc = n.new('ShaderNodeTexCoord')
+    if repeat != (1, 1):
+        mp = n.new('ShaderNodeMapping')
+        mp.inputs['Scale'].default_value = (repeat[0], repeat[1], 1)
+        links.new(tc.outputs['UV'], mp.inputs[0])
+        links.new(mp.outputs[0], tex.inputs[0])
+    else:
+        links.new(tc.outputs['UV'], tex.inputs[0])
+    links.new(tex.outputs['Color'], bsdf.inputs['Base Color'])
+    if emit > 0:
+        links.new(tex.outputs['Color'], bsdf.inputs['Emission Color'])
+        bsdf.inputs['Emission Strength'].default_value = emit
+    if alpha:
+        links.new(tex.outputs['Alpha'], bsdf.inputs['Alpha'])
+        m.surface_render_method = 'DITHERED'
+    if bump > 0:
+        height = n.new('ShaderNodeBump')
+        height.inputs['Strength'].default_value = bump
+        height.inputs['Distance'].default_value = .012
+        links.new(tex.outputs['Color'], height.inputs['Height'])
+        links.new(height.outputs['Normal'], bsdf.inputs['Normal'])
+    _surface_cache[key] = m
+    return m
+
+
+def decal_plane(parent, name, loc, size, image_path, *, turn=(0, 0, 0), emit=0.,
+                alpha=False, rough=.58, ink=0., frame_depth=0., frame_mat=None):
+    """Place an illustrated PNG plane in 3D space with optional inked backing frame."""
+    mat = image_surface(f"{name} tex", image_path, rough=rough, bump=0., emit=emit, alpha=alpha)
+    if frame_depth > 0 and frame_mat is not None:
+        holder = grp(name, loc, turn, parent=parent)
+        bm = g_plane(size[0], size[1])
+        obj(name + ' face', bm, mat, (0, 0, frame_depth * .5 + .0015), (0, 0, 0), holder, ink=0.)
+        solid(holder, name + ' frame', (0, 0, 0), (size[0] + .018, size[1] + .018, frame_depth),
+              frame_mat, bevel=.004, ink=ink)
+        return holder
+    bm = g_plane(size[0], size[1])
+    return obj(name, bm, mat, loc, turn, parent, ink=ink)

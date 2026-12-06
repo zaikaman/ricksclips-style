@@ -1,0 +1,384 @@
+{
+  "music": {
+    "file": "Raw/sound/music.mp3",
+    "level_db": -36.5,
+    "gain": [
+      [
+        0.0,
+        0.78
+      ],
+      [
+        0.2273,
+        1
+      ],
+      [
+        6.5,
+        0.9
+      ],
+      [
+        8.8295,
+        0.71
+      ],
+      [
+        12.4318,
+        0.84
+      ],
+      [
+        18.3295,
+        1.04
+      ],
+      [
+        27.0682,
+        0.94
+      ],
+      [
+        30.7273,
+        1.08
+      ],
+      [
+        42.4205,
+        0.8
+      ],
+      [
+        47.9091,
+        0.83
+      ],
+      [
+        51.0227,
+        1.08
+      ],
+      [
+        55.5795,
+        1.03
+      ],
+      [
+        58.0909,
+        0.98
+      ],
+      [
+        59.0,
+        0
+      ]
+    ]
+  },
+  "effects": [
+    {
+      "at": 0.0568,
+      "file": "Raw/sound/cabin-air.wav",
+      "seconds": 0.6364,
+      "peak_db": -33
+    },
+    {
+      "at": 1.5227,
+      "file": "Raw/sound/rustle.wav",
+      "seconds": 0.5341,
+      "peak_db": -23
+    },
+    {
+      "at": 1.9239,
+      "file": "Raw/sound/desk-hit.wav",
+      "seconds": 0.1932,
+      "peak_db": -21
+    },
+    {
+      "at": 2.025,
+      "file": "Raw/sound/desk-hit.wav",
+      "seconds": 0.2045,
+      "peak_db": -24
+    },
+    {
+      "at": 2.1,
+      "file": "Raw/sound/desk-hit.wav",
+      "seconds": 0.1705,
+      "peak_db": -29
+    },
+    {
+      "at": 4.3705,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.5455,
+      "peak_db": -32
+    },
+    {
+      "at": 5.7727,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2841,
+      "peak_db": -24
+    },
+    {
+      "at": 8.8977,
+      "file": "Raw/sound/distant-boom.wav",
+      "seconds": 1.8182,
+      "peak_db": -24
+    },
+    {
+      "at": 9.4091,
+      "file": "Raw/sound/lawn-hit.wav",
+      "seconds": 0.3182,
+      "peak_db": -29
+    },
+    {
+      "at": 12.7239,
+      "file": "Raw/sound/roof-hit.wav",
+      "seconds": 0.2045,
+      "peak_db": -21
+    },
+    {
+      "at": 12.8364,
+      "file": "Raw/sound/roof-hit.wav",
+      "seconds": 0.1818,
+      "peak_db": -27
+    },
+    {
+      "at": 12.9489,
+      "file": "Raw/sound/roof-hit.wav",
+      "seconds": 0.1932,
+      "peak_db": -27
+    },
+    {
+      "at": 13.3648,
+      "file": "Raw/sound/roof-hit.wav",
+      "seconds": 0.1932,
+      "peak_db": -28
+    },
+    {
+      "at": 14.0,
+      "file": "Raw/sound/lawn-hit.wav",
+      "seconds": 0.2614,
+      "peak_db": -24
+    },
+    {
+      "at": 14.1,
+      "file": "Raw/sound/lawn-hit.wav",
+      "seconds": 0.1932,
+      "peak_db": -27
+    },
+    {
+      "at": 14.1614,
+      "file": "Raw/sound/lawn-hit.wav",
+      "seconds": 0.2045,
+      "peak_db": -28
+    },
+    {
+      "at": 15.1648,
+      "file": "Raw/sound/lawn-hit.wav",
+      "seconds": 0.1932,
+      "peak_db": -34
+    },
+    {
+      "at": 15.8625,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.3636,
+      "peak_db": -32
+    },
+    {
+      "at": 22.4511,
+      "file": "Raw/sound/desk-hit.wav",
+      "seconds": 0.1591,
+      "peak_db": -29
+    },
+    {
+      "at": 22.858,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4091,
+      "peak_db": -27
+    },
+    {
+      "at": 23.2841,
+      "file": "Raw/sound/rustle.wav",
+      "seconds": 0.4886,
+      "peak_db": -28.5
+    },
+    {
+      "at": 24.4648,
+      "file": "Raw/sound/cabin-air.wav",
+      "seconds": 2.3864,
+      "peak_db": -34
+    },
+    {
+      "at": 25.592,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2386,
+      "peak_db": -26
+    },
+    {
+      "at": 25.983,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2386,
+      "peak_db": -26
+    },
+    {
+      "at": 26.883,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2386,
+      "peak_db": -28
+    },
+    {
+      "at": 27.5341,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2614,
+      "peak_db": -25
+    },
+    {
+      "at": 28.2977,
+      "file": "Raw/sound/radio-frequency.wav",
+      "seconds": 0.5341,
+      "peak_db": -31
+    },
+    {
+      "at": 28.4977,
+      "file": "Raw/sound/cabin-air.wav",
+      "seconds": 2.7841,
+      "peak_db": -28
+    },
+    {
+      "at": 28.908,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4773,
+      "peak_db": -31
+    },
+    {
+      "at": 29.9625,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4773,
+      "peak_db": -31
+    },
+    {
+      "at": 30.1818,
+      "file": "Raw/sound/cabin-air.wav",
+      "seconds": 0.5227,
+      "peak_db": -25
+    },
+    {
+      "at": 30.8523,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2273,
+      "peak_db": -29
+    },
+    {
+      "at": 30.9727,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4773,
+      "peak_db": -31
+    },
+    {
+      "at": 32.2739,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4773,
+      "peak_db": -31
+    },
+    {
+      "at": 35.7648,
+      "file": "Raw/sound/camera-click.wav",
+      "seconds": 0.3523,
+      "peak_db": -24
+    },
+    {
+      "at": 36.1102,
+      "file": "Raw/sound/camera-click.wav",
+      "seconds": 0.2955,
+      "peak_db": -29
+    },
+    {
+      "at": 36.367,
+      "file": "Raw/sound/camera-click.wav",
+      "seconds": 0.3864,
+      "peak_db": -23
+    },
+    {
+      "at": 37.2932,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.5455,
+      "peak_db": -25
+    },
+    {
+      "at": 37.9432,
+      "file": "Raw/sound/rustle.wav",
+      "seconds": 0.6136,
+      "peak_db": -24
+    },
+    {
+      "at": 38.6045,
+      "file": "Raw/sound/lawn-hit.wav",
+      "seconds": 0.2614,
+      "peak_db": -28
+    },
+    {
+      "at": 39.3932,
+      "file": "Raw/sound/cabin-air.wav",
+      "seconds": 2.7841,
+      "peak_db": -28
+    },
+    {
+      "at": 40.033,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4773,
+      "peak_db": -31
+    },
+    {
+      "at": 40.8182,
+      "file": "Raw/sound/cabin-air.wav",
+      "seconds": 1.5795,
+      "peak_db": -27
+    },
+    {
+      "at": 43.6932,
+      "file": "Raw/sound/mechanical-click.wav",
+      "seconds": 0.2955,
+      "peak_db": -28
+    },
+    {
+      "at": 45.1477,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.4091,
+      "peak_db": -24
+    },
+    {
+      "at": 46.5011,
+      "file": "Raw/sound/desk-hit.wav",
+      "seconds": 0.1932,
+      "peak_db": -32
+    },
+    {
+      "at": 50.4659,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.5227,
+      "peak_db": -28
+    },
+    {
+      "at": 51.0034,
+      "file": "Raw/sound/camera-click.wav",
+      "seconds": 0.4091,
+      "peak_db": -21
+    },
+    {
+      "at": 51.9125,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.5455,
+      "peak_db": -32
+    },
+    {
+      "at": 52.6364,
+      "file": "Raw/sound/rustle.wav",
+      "seconds": 0.4545,
+      "peak_db": -24
+    },
+    {
+      "at": 53.3864,
+      "file": "Raw/sound/camera-click.wav",
+      "seconds": 0.3409,
+      "peak_db": -26
+    },
+    {
+      "at": 54.6023,
+      "file": "Raw/sound/desk-hit.wav",
+      "seconds": 0.2386,
+      "peak_db": -25
+    },
+    {
+      "at": 55.6932,
+      "file": "Raw/sound/softer-rustle.wav",
+      "seconds": 0.375,
+      "peak_db": -29
+    }
+  ]
+}

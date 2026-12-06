@@ -1,0 +1,186 @@
+{
+  "music": {
+    "file": "Raw/foley/After closing.wav",
+    "level_db": -35,
+    "gain": [
+      [
+        0,
+        0
+      ],
+      [
+        0.25,
+        0.76
+      ],
+      [
+        19.942,
+        0.8
+      ],
+      [
+        21.153,
+        0.46
+      ],
+      [
+        25.9,
+        0.57
+      ],
+      [
+        27.080999999999996,
+        0.85
+      ],
+      [
+        36.30199999999999,
+        0.74
+      ],
+      [
+        37.846999999999994,
+        0.27
+      ],
+      [
+        38.827,
+        0.91
+      ],
+      [
+        47.158,
+        0.78
+      ],
+      [
+        47.968,
+        0
+      ]
+    ]
+  },
+  "effects": [
+    {
+      "at": 0,
+      "file": "Raw/foley/paper.wav",
+      "seconds": 0.38,
+      "peak_db": -22
+    },
+    {
+      "at": 2.643,
+      "file": "Raw/foley/paper.wav",
+      "seconds": 0.38,
+      "peak_db": -23
+    },
+    {
+      "at": 6.792,
+      "file": "Raw/foley/latch.wav",
+      "seconds": 0.23,
+      "peak_db": -22
+    },
+    {
+      "at": 10.078000000000001,
+      "file": "Raw/foley/paper.wav",
+      "seconds": 0.38,
+      "peak_db": -25
+    },
+    {
+      "at": 10.698,
+      "file": "Raw/foley/gavel.wav",
+      "seconds": 0.28,
+      "peak_db": -17
+    },
+    {
+      "at": 11.376000000000003,
+      "file": "Raw/foley/hall step.wav",
+      "seconds": 0.19,
+      "peak_db": -24
+    },
+    {
+      "at": 11.856000000000002,
+      "file": "Raw/foley/hall step.wav",
+      "seconds": 0.19,
+      "peak_db": -24
+    },
+    {
+      "at": 12.346000000000002,
+      "file": "Raw/foley/hall step.wav",
+      "seconds": 0.19,
+      "peak_db": -24
+    },
+    {
+      "at": 12.846000000000002,
+      "file": "Raw/foley/hall step.wav",
+      "seconds": 0.19,
+      "peak_db": -23
+    },
+    {
+      "at": 13.336000000000002,
+      "file": "Raw/foley/hall step.wav",
+      "seconds": 0.19,
+      "peak_db": -25
+    },
+    {
+      "at": 14.148000000000001,
+      "file": "Raw/foley/bunk.wav",
+      "seconds": 0.55,
+      "peak_db": -22
+    },
+    {
+      "at": 16.458000000000002,
+      "file": "Raw/foley/sign.wav",
+      "seconds": 0.51,
+      "peak_db": -22
+    },
+    {
+      "at": 21.412999999999997,
+      "file": "Raw/foley/scrape.wav",
+      "seconds": 0.6,
+      "peak_db": -18
+    },
+    {
+      "at": 23.35,
+      "file": "Raw/foley/latch.wav",
+      "seconds": 0.23,
+      "peak_db": -24
+    },
+    {
+      "at": 29.570999999999998,
+      "file": "Raw/foley/counting.wav",
+      "seconds": 0.2,
+      "peak_db": -23
+    },
+    {
+      "at": 30.859999999999992,
+      "file": "Raw/foley/counting.wav",
+      "seconds": 0.2,
+      "peak_db": -24
+    },
+    {
+      "at": 31.86999999999999,
+      "file": "Raw/foley/phone pickup.wav",
+      "seconds": 0.19,
+      "peak_db": -22
+    },
+    {
+      "at": 33.53999999999999,
+      "file": "Raw/foley/counting.wav",
+      "seconds": 0.2,
+      "peak_db": -23
+    },
+    {
+      "at": 36.13199999999999,
+      "file": "Raw/foley/bullion slide.wav",
+      "seconds": 1.26,
+      "peak_db": -19
+    },
+    {
+      "at": 37.897,
+      "file": "Raw/foley/bullion catch.wav",
+      "seconds": 0.45,
+      "peak_db": -15
+    },
+    {
+      "at": 43.368,
+      "file": "Raw/foley/bunk.wav",
+      "seconds": 0.55,
+      "peak_db": -25
+    },
+    {
+      "at": 46.868,
+      "file": "Raw/foley/counting.wav",
+      "seconds": 0.2,
+      "peak_db": -21
+    }
+  ]
+}

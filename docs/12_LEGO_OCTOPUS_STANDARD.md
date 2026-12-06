@@ -1,6 +1,6 @@
-# Production standard for new cinematic Shorts
+# LEGO Octopus staging study
 
-Start with the approved *The LEGO Octopus Lost for 29 Years*. Its 45.267-second cut moves from a tiny object on a beach to a cargo ship tipping in a storm, then returns to the object through a series of smaller discoveries. The [bundled visual reference](../reference/lego-octopus/approved-visual-reference.mp4) keeps the full edit and captions at 720 × 1280 and 30 fps. Use a project's supplied reference when available. The [Japan office cut](11_PUSH_OUT_ROOM_STANDARD.md) is a worked example for handoffs, entrances and held reactions. The [X mine comparison](10_X_VIDEO_QUALITY.md) shows other ways to use set depth and motivated camera moves.
+Start new projects with the [Island With One Rule production standard](14_ISLAND_WITH_ONE_RULE_STANDARD.md). Use the approved *The LEGO Octopus Lost for 29 Years* as a secondary reference for scale changes, supported props and character contact. Its 45.267-second cut moves from a tiny object on a beach to a cargo ship tipping in a storm, then returns to the object through a series of smaller discoveries. The [bundled visual reference](../reference/lego-octopus/approved-visual-reference.mp4) keeps the full edit and captions at 720 × 1280 and 30 fps. Use a project's supplied reference when available. The [Japan office cut](11_PUSH_OUT_ROOM_STANDARD.md) is a worked example for handoffs, entrances and held reactions. The [X mine comparison](10_X_VIDEO_QUALITY.md) shows other ways to use set depth and motivated camera moves.
 
 ## Choose a story worth animating
 

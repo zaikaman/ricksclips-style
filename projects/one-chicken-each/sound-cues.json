@@ -1,0 +1,218 @@
+{
+  "music": {
+    "file": "Raw/foley/A chicken apiece.wav",
+    "level_db": -32.6,
+    "gain": [
+      [
+        0,
+        0.4
+      ],
+      [
+        0.25,
+        0.82
+      ],
+      [
+        13.53542,
+        0.7
+      ],
+      [
+        34.20252,
+        0.47
+      ],
+      [
+        36.45025,
+        0.83
+      ],
+      [
+        58.61666666666667,
+        0.7
+      ],
+      [
+        59.06666666666667,
+        0
+      ]
+    ]
+  },
+  "effects": [
+    {
+      "at": 0.0,
+      "file": "Raw/foley/Coins down cobbles.wav",
+      "seconds": 0.66,
+      "peak_db": -18
+    },
+    {
+      "at": 2.00635,
+      "file": "Raw/foley/Boot on stones.wav",
+      "seconds": 0.24,
+      "peak_db": -23
+    },
+    {
+      "at": 3.03635,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -25
+    },
+    {
+      "at": 4.29635,
+      "file": "Raw/foley/Chalk strokes.wav",
+      "seconds": 0.58,
+      "peak_db": -24
+    },
+    {
+      "at": 6.42067,
+      "file": "Raw/foley/Air from hand.wav",
+      "seconds": 0.82,
+      "peak_db": -22
+    },
+    {
+      "at": 8.34608,
+      "file": "Raw/foley/Coins down cobbles.wav",
+      "seconds": 0.66,
+      "peak_db": -24
+    },
+    {
+      "at": 9.64552,
+      "file": "Raw/foley/Air from hand.wav",
+      "seconds": 0.82,
+      "peak_db": -24
+    },
+    {
+      "at": 10.48552,
+      "file": "Raw/foley/Air from hand.wav",
+      "seconds": 0.72,
+      "peak_db": -25
+    },
+    {
+      "at": 13.8875,
+      "file": "Raw/foley/Air from hand.wav",
+      "seconds": 0.72,
+      "peak_db": -23
+    },
+    {
+      "at": 14.9175,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -21
+    },
+    {
+      "at": 16.70075,
+      "file": "Raw/foley/Fire snaps.wav",
+      "seconds": 1.45,
+      "peak_db": -25
+    },
+    {
+      "at": 18.29023,
+      "file": "Raw/foley/Shell breaks.wav",
+      "seconds": 0.29,
+      "peak_db": -23
+    },
+    {
+      "at": 22.25375,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -26
+    },
+    {
+      "at": 23.86475,
+      "file": "Raw/foley/Shell breaks.wav",
+      "seconds": 0.27,
+      "peak_db": -24
+    },
+    {
+      "at": 25.24808,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -24
+    },
+    {
+      "at": 27.39617,
+      "file": "Raw/foley/Boot on stones.wav",
+      "seconds": 0.24,
+      "peak_db": -23
+    },
+    {
+      "at": 27.76617,
+      "file": "Raw/foley/Boot on stones.wav",
+      "seconds": 0.24,
+      "peak_db": -25
+    },
+    {
+      "at": 30.06544,
+      "file": "Raw/foley/Shell breaks.wav",
+      "seconds": 0.26,
+      "peak_db": -24
+    },
+    {
+      "at": 31.12023,
+      "file": "Raw/foley/Chalk strokes.wav",
+      "seconds": 0.58,
+      "peak_db": -25
+    },
+    {
+      "at": 32.47142,
+      "file": "Raw/foley/Chalk strokes.wav",
+      "seconds": 0.58,
+      "peak_db": -25
+    },
+    {
+      "at": 35.13252,
+      "file": "Raw/foley/Shell breaks.wav",
+      "seconds": 0.4,
+      "peak_db": -19
+    },
+    {
+      "at": 35.56252,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -24
+    },
+    {
+      "at": 37.19025,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -26
+    },
+    {
+      "at": 39.53969,
+      "file": "Raw/foley/Boot on stones.wav",
+      "seconds": 0.24,
+      "peak_db": -26
+    },
+    {
+      "at": 41.20254,
+      "file": "Raw/foley/Shell breaks.wav",
+      "seconds": 0.38,
+      "peak_db": -25
+    },
+    {
+      "at": 45.1404,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.57,
+      "peak_db": -26
+    },
+    {
+      "at": 47.21779,
+      "file": "Raw/foley/Chicken notes.wav",
+      "seconds": 0.63,
+      "peak_db": -24
+    },
+    {
+      "at": 49.18337,
+      "file": "Raw/foley/Boot on stones.wav",
+      "seconds": 0.24,
+      "peak_db": -23
+    },
+    {
+      "at": 51.39337,
+      "file": "Raw/foley/Shell breaks.wav",
+      "seconds": 0.31,
+      "peak_db": -20
+    },
+    {
+      "at": 57.79677,
+      "file": "Raw/foley/Coins down cobbles.wav",
+      "seconds": 0.66,
+      "peak_db": -23
+    }
+  ]
+}

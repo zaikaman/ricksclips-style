@@ -1,22 +1,28 @@
 # Shot plan
 
-Watch the [approved LEGO Octopus Short](../../docs/12_LEGO_OCTOPUS_STANDARD.md#watch-these-beats-before-staging). Compare the pebble and ship at the opening, the container's slide and drop, and the lift from the rock to Adam's reaction.
+Watch the [approved Island With One Rule cut](../../docs/14_ISLAND_WITH_ONE_RULE_STANDARD.md). Study the mat-to-dock reveal, the practical details in the cabin and boat, and the suitcase transfer. Plan original equivalents for your story.
 
 ## Premise and opening
 
-| Source and fresh angle | First frame and opening line | Second visual development | Final image |
+| Source and fresh angle | Frame-zero action | Next new visual information | Final image |
 | --- | --- | --- | --- |
 | … | … | … | … |
 
-Map the physical beats before sending the tagged script. Add times after the chosen narration arrives.
+## Scenes and beats
 
-## Story beats and coverage
-
-| Narration cue and time | What physically changes | What the viewer learns | Camera and reaction | Sound |
+| Narration cue and time | Location and what changes | What the viewer learns | Camera reveal and foreground | Acting onset, follow-up and sound |
 | --- | --- | --- | --- | --- |
 | … | … | … | … | … |
 
-Give each beat a visible result. Alternate wide and close views when the change helps the story. Keep a foreground edge, subject and readable background at different depths. For a longer composition, plan what changes inside the frame. Check the captioned export at phone size.
+Map the locations and physical beats before sending the tagged script. Add times after the chosen narration arrives. When reusing a location, write what this view reveals that the previous view did not. Replace repeated angles or stretches that have no visible development. Start most gestures with a short, decisive action and keep the camera, subject, foreground or environment moving through any hold.
+
+## Set details
+
+| Set and real-world reference | Foreground and background depth | Materials, construction and wear | Light and environmental movement | Tight and wide views to review |
+| --- | --- | --- | --- | --- |
+| … | … | … | … | … |
+
+Give each set its own details. Model the fittings, edges and hardware seen in close shots. Use materials at believable scale and practical light that fits the location. Check that the flat stickmen, their hand contacts and the story props read against the detailed surroundings at phone size.
 
 ## Hardest interaction
 
@@ -24,7 +30,7 @@ Give each beat a visible result. Alternate wide and close views when the change 
 | --- | --- | --- | --- |
 | … | … | … | … |
 
-Build this action first. Mark approach, contact, closest clearance, travel, release and landing in `REVIEW_TIMES` where they apply. Check the whole body against surfaces and furniture in both wide and close views. Check feet and reach in consecutive frames and play the action at speed with the chosen mix.
+Build this action first. Mark approach, contact, closest clearance, travel, release and landing in `REVIEW_TIMES` where they apply. Check feet, shoulders and the whole body against surfaces in close and wide views. Check that black stick limbs and the character palette read in each set.
 
 ## Review record
 
@@ -32,4 +38,4 @@ Build this action first. Mark approach, contact, closest clearance, travel, rele
 | --- | --- | --- |
 | … | … | … |
 
-Log the last complete cache and the changed frame ranges before a repair. Audit the encoded export and inspect every shot row and consecutive contact sequence.
+Review the action ranges and the full moving preview with sound. Compare the edit with the reference, then audit the encoded export. Record the last complete cache before repairing a shot.

@@ -65,6 +65,7 @@ def hide_group(parent, visible):
 
 class CineStage:
     def __init__(self, sets, looks, duration, shots, act, props, attachments=None, camera_accent=None):
+        self.flat_cast = arg('--character-palette','lit') == 'flat'
         self.sets = sets
         self.looks = looks
         self.duration = duration
@@ -101,7 +102,7 @@ class CineStage:
         S.collection.objects.link(self.camera)
         S.camera = self.camera
         S.render.resolution_percentage = 100
-        # Diffuse lighting keeps canvas colours readable, while the cutout still casts a real shadow.
+        # The cutout and its contact shadow anchor the cast to the lit environment.
         self.shadow_material = soft_contact()
         self.make_sky()
 
@@ -140,7 +141,11 @@ class CineStage:
             bsdf = n.get('Principled BSDF')
             img_node = n.new('ShaderNodeTexImage')
             img_node.interpolation = 'Linear'
-            links.new(img_node.outputs['Color'], bsdf.inputs['Base Color'])
+            if self.flat_cast:
+                bsdf.inputs['Base Color'].default_value = (0, 0, 0, 1)
+                bsdf.inputs['Specular IOR Level'].default_value = 0
+            else:
+                links.new(img_node.outputs['Color'], bsdf.inputs['Base Color'])
             links.new(img_node.outputs['Color'], bsdf.inputs['Emission Color'])
             links.new(img_node.outputs['Alpha'], bsdf.inputs['Alpha'])
             bsdf.inputs['Emission Strength'].default_value = .98
@@ -175,20 +180,23 @@ class CineStage:
         for i, a in enumerate(actors):
             card, contact, image, shader = self.slot(i)
             card.hide_render = False
-            contact.hide_render = a.get('seated',False)
+            pitch = a.get('pitch', 0)
+            roll = a.get('roll', a.get('lean', 0))
+            contact.hide_render = (a.get('seated', False) or a.get('no_shadow', False)
+                                   or abs(pitch) > 0.4 or abs(roll) > 1.2)
             x,y,z = a['pos']
             s = a.get('scale',1)
             card.location = (x,y,z)
             card.scale = (s,s,s)
             yaw = math.atan2(camera[0] - x, camera[2] - z)
-            card.rotation_euler = (0, a.get('facing', yaw*.88 + a.get('yaw',0)), a.get('lean',0))
+            card.rotation_euler = (pitch, a.get('facing', yaw*.88 + a.get('yaw',0)), roll)
             contact.location = (x,.012,z)
             contact.scale = (s*.90,s*.92,1)
             filename = a['card']
             source = self.images_used(filename)
             if image.image != source:
                 image.image = source
-            shader.inputs['Emission Strength'].default_value = a.get('emission',.98)
+            shader.inputs['Emission Strength'].default_value = a.get('emission', 1.42 if self.flat_cast else .98)
             anchors = self.poses.get(filename)
             if anchors:
                 for side, (u,v) in anchors.items():
@@ -221,11 +229,20 @@ class CineStage:
         self.props(shot, t)
         self.camera.location = xyz(pos)
         direction = xyz(look) - xyz(pos)
-        orientation = direction.to_track_quat('-Z','Y')
-        roll = math.radians(shot.get('roll',1.28)*math.sin(t*1.72))
+        if shot.get('up') is not None:
+            fwd = direction.normalized()
+            up_vec = xyz(shot['up']).normalized()
+            right = fwd.cross(up_vec).normalized()
+            true_up = right.cross(fwd).normalized()
+            orientation = Matrix((right, true_up, -fwd)).transposed().to_quaternion()
+        else:
+            orientation = direction.to_track_quat('-Z','Y')
+        roll = math.radians(shot.get('roll_bias', 0.0) + shot.get('roll',1.28)*math.sin(t*1.72))
         self.camera.rotation_quaternion = orientation @ Quaternion((0,0,1),roll)
         self.cam_data.angle_y = math.radians(coords[6])
         focus = shot.get('focus_target')
+        if callable(focus):
+            focus = focus(t)
         distance = (xyz(focus)-self.camera.location).dot(direction.normalized()) if focus is not None else direction.length
         self.cam_data.dof.focus_distance = max(self.cam_data.clip_start, distance + shot.get('focus_bias',0))
         self.cam_data.dof.aperture_fstop = shot.get('fstop',3.35)

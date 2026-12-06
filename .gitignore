@@ -40,6 +40,8 @@ out/
 *.mp4
 !/reference/japan-office/approved-visual-reference.mp4
 !/reference/lego-octopus/approved-visual-reference.mp4
+!/reference/five-more-years/approved-visual-reference.mp4
+!/reference/island-with-one-rule/approved-visual-reference.mp4
 *.mov
 *.mkv
 *.webm

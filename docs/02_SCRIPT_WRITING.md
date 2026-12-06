@@ -6,12 +6,26 @@ same topic: popular stories get copied by dozens of AI-slop channels with near-i
 
 ## Write a cinematic Short
 
-Use the [LEGO Octopus standard](12_LEGO_OCTOPUS_STANDARD.md) to choose a story with an opening event, several visible developments, and a final image. Try the title and the opening together. The LEGO title names one tiny object and a 29-year mystery. The opening shows the object first and the ship next.
+Use the [Island With One Rule standard](14_ISLAND_WITH_ONE_RULE_STANDARD.md) to choose a story with an opening event, distinct scenes, several visible developments, and a final image. Try the title and the opening together. In the island cut the mat is already whipping through frame zero, and the wider view shows who is flagging down the boat.
 
 1. Write the first line against a clear action in frame zero. Decide what the viewer sees change next. Give them enough context to follow the action and a question the story can answer.
 2. Outline the middle in verbs. In the LEGO cut, the ship rolls, a container slides and drops, the contents drift, the tide recedes, and Adam picks up different finds. If a clause gives context, put it over an action or set detail that helps explain it. Move into a new angle or scale each time it gives the viewer a clearer piece of the story.
 3. Pay off the opening with a physical result or reaction. Drop a line if the picture already delivers it. Keep any discussion prompt in the pinned comment so the narration can end on the payoff.
-4. Use inline ElevenLabs performance tags. Give a surprising action a short line, and make room for the reaction when it needs it. The 134-word LEGO script runs 45.267 seconds with the supplied take. Use the chosen take to set the actual timing.
+4. [Direct the narration](#direct-the-narration) with inline ElevenLabs performance tags. Give a surprising action a short line, and make room for the reaction when it needs it. The 134-word LEGO script runs 45.267 seconds with the supplied take. Use the chosen take to set the actual timing.
+
+## Direct the narration
+
+Default to a lively, excited storyteller. Start the physical hook with `[excited]`, then repeat `[excited]` immediately before the biggest reveals, reversals, and punchlines. Place fresh cues inline as the delivery changes. The 140-word *Born at Eighty* script used six `[excited]` cues. Use that as a reference for a Short of similar length and choose the spots according to the story.
+
+Use `[surprised]` or `[incredulous]` for a sudden turn, `[animated]` for brisk setup, and `[playfully]` or `[amused]` for a joke. Keep action lines short and use questions and exclamation points where a spoken reaction calls for them. Save `[gently]` and `[softly]` for a moment such as a tender ending.
+
+```text
+[excited] The undertaker hears a knock from inside the coffin. [surprised] He lifts the lid, and an eighty-year-old man blinks up at him. [excited] It’s his first day alive!
+
+[animated] At the hospital, it takes two people to get him out of bed. [excited] A year later, he’s the one pushing the wheelchair! [playfully] His first payday? [excited] A pension check!
+```
+
+Before handing off the script, read the opening and each story turn aloud with the cues. Check that each rise in energy lands on a specific action or new piece of information. Use the user's chosen take for timing.
 
 ## The Ricks formula (from the style study)
 
@@ -50,13 +64,11 @@ Why Perfect Railroads Don't Work (24M), Job Nobody Wants in Japan (16M), Why Sai
 
 ## Practical adjustments
 
-- Tone: **energetic but grounded**. Not fully comedic like Ricks. The voice is mid-range, not cartoony or high-pitched.
+- Keep the voice grounded and mid-range, with brisk delivery and clear bursts of excitement at the story turns.
 - **Controversy and numbers drive comments**: "he sold it *twice*", money figures, a moral grey zone people argue about.
 - Length: 45–65 s is the sweet spot. Longer is fine when the story needs it, but every extra second needs higher retention.
   Cut 10–15 s if the middle drags.
 - Explain *how* things started (how the rivals became rivals, how the trick began).
 - Don't let the ending drag. Land the final image and cut.
-- ElevenLabs v3 audio tags drive the performance: `[hushed]`, `[storytelling]`, `[beat]`, `[whispers]`, `[building]`, `[stunned]`, `[quick]`, `[wry]`.
-  Write `...` for a breath pause.
 - Film/book retellings: our own words, crediting the source in the caption, description and pinned comment.
 

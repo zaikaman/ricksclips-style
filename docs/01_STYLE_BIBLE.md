@@ -1,5 +1,7 @@
 # Ricks Clips Style Bible
 
+For cinematic Blender, use the [approved Island With One Rule standard](14_ISLAND_WITH_ONE_RULE_STANDARD.md) for realistic surroundings, pacing, varied coverage and the flat stickman palette. The original web style study follows.
+
 The target is the Ricks Clips (@RicksClips3000) look, replicated as closely as possible.
 **Always compare against the reference (reference/ricks-study/) before delivering. Never fall back to the kit's default look.**
 We copy the *style*. Stories, scripts, characters and shots are always our own.

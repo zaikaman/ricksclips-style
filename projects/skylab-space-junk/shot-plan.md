@@ -1,0 +1,48 @@
+# A Space Station Fell. This Teen Made $10,000.
+
+The opening follows a crinkled sandwich bag up to Stan's face, then jumps to Skylab coming apart on reentry. In the last shot, Stan accepts the newspaper's prize and the camera ends on the scraps beside it. The bag ties together scenes with different actions, settings and stakes. Use the approved [LEGO Octopus cut](../../docs/12_LEGO_OCTOPUS_STANDARD.md) for the opening scale change and the [Japan office study](../../docs/11_PUSH_OUT_ROOM_STANDARD.md) for supported handoffs and staggered reactions.
+
+## Story beats
+
+| Narration cue | Visible action and result | Camera, performance and sound |
+| --- | --- | --- |
+| “This kid got ten thousand dollars” | Stan tips the bag. Charred pieces travel out of the open mouth, strike the editor's desk and slide to a stop. | Open in motion beside the paper stack. Track the leading scrap, then reveal Stan and the editor with the scrap still visible. A thin plastic crackle gives way to individual desk ticks. |
+| “They fell out of a space station” | Skylab tumbles. A visible part separates and the debris spreads into a widening train. | Start close on the asymmetric station and pull back to the dark Indian Ocean. Shift from a single bright edge to several trails. Use the yard perspective for the sonic boom and debris sounds. |
+| “A few pieces rattle off a garden shed” | High trails cross behind the shed. At roof level, small dark pieces strike the sloping roof and scatter into the yard. Stan crouches and lifts one into the porch light. | Use a brief exterior wide to establish the roof, ground and Stan's route. Track the eave drop, then hold long enough for his eyes to find the piece in his hand. Separate roof pings, ground hits and the scrape of his pickup. |
+| “A San Francisco newspaper has offered a prize” | In the newsroom a prize notice rolls off the press. Back in Esperance, a radio delivers the news and Stan gathers the pieces into the bag. | Move alongside the printed sheet, then cut from its bold prize type to the radio dial. Keep the bag open with a visible hold or support and follow one piece into it. |
+| “An Australian radio station helps get him on a plane” | A station worker reaches for a phone. At departure, Stan crosses the boarding threshold with the bag. | Cut from the handset receiver to the departure counter and use one boarding action. The terminal's window and aircraft give the frame depth. |
+| “Reporters swarm him at the airport” | A photographer steps into the foreground and raises a camera. A second reporter leans in, and Stan brings the bag to his chest. | Track the change from an open exit to a crowded lane, with time for Stan to register the flashes. Use offsets so cameras, elbows and Stan never occupy the same space. |
+| “He gets the bag to the newspaper in time” | The editor takes the bag and sets it on the desk. The bag goes for authentication. | Use the editor's side of the desk, with a brief handover and a look at the evidence. The opening already shows the pour. Match the settled bag to the tray at the lab. |
+| “That blackened stuff?” | A technician moves a piece onto a tray and turns it under a work lamp. Reveal its texture and the connection to Skylab's insulation. | Move from hands and tray to a macro of the fragment, then back to the technician's recognition. The lab activity is a visual reconstruction. |
+| “The newspaper hands Stan ten thousand dollars” | Stan accepts the prize in front of the press. His eyes move from the prize to the scraps. | Frame the editor, prize and Stan together. A press flash reveals the full composition. Land on the same scrap silhouette as the opener and allow it to register. |
+
+## First build and physics review
+
+Build the newsroom bag pour first. It contains a deforming held object, multiple independently moving pieces, a hard landing and a stop that must read in the opening macro. Block the actual bag volume and open mouth against the grip. Fit each piece's collision envelope to its mesh. Preview the pour at phone size and normal speed before reusing the scrap assets in the yard and lab.
+
+| Interaction | Support and motion | Add to `REVIEW_TIMES` once the take sets the timing |
+| --- | --- | --- |
+| Newsroom bag pour | The hand grips the bag at the rim. Pieces rest inside until the tilt moves them to the opening. They clear the plastic lip and fingertips, accelerate down, bounce with diminishing energy, and settle on the desk plane. Keep the bag above the desk and clear of the papers. | Initial grip, first piece at the lip, closest pass to fingers, last piece clearing the bag, first desk strike, closest pass to paper stack, last bounce and final rest. |
+| Reentry and breakup | Use NASA's photographed Skylab silhouette with one surviving large workshop wing and the telescope array. Maintain heading and angular momentum as parts detach. Grow separation downrange. Cut to the yard for small cooled fragments that behave like light charred material. | Initial tumble, first detachment, closest fragment pass, clear separation and ground-perspective cut. |
+| Shed strike and pickup | Use the real roof slope and eave as surfaces. A fragment hits, moves down or off the roof, falls and settles before Stan touches it. Anchor feet through the crouch. Move the piece with his hand only from the grip. | First roof hit, closest pass to gutter, departure, ground hit, rest, fingers approaching, pinch, clearance of ground, and held reveal. |
+| Carry and newsroom handoff | The pinch at the bag's top supports its load. The contents sag with the bag. During the handoff the editor closes their grip before Stan releases. The bag base compresses slightly when it seats on the desk. | Carry swings in the terminal, nearest reporter clearance, editor grip, Stan release, desk contact and settling. |
+| Lab and prize | Keep the fragment supported by tray or tool throughout. Keep the check or award prop supported through the two-hand transfer and visible beside the scraps. | Tool grip, lift clearance, tray contact and release, prize grip, transfer and held reaction. |
+
+## Historical checks
+
+- NASA documents the July 1979 reentry and debris over Western Australia, and its history confirms Stan Thornton's age, his backyard find, the prize and the identification of the scraps as Skylab insulation. Use Western Australian nighttime for the ground view. [NASA reentry account](https://www.nasa.gov/history/45-years-ago-skylab-reenters-earths-atmosphere/) · [NASA history](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch19.htm) · [NASA Skylab imagery](https://www.nasa.gov/mission/skylab/)
+- Sources give different deadline lengths. NASA records 48 hours. A contemporary report and Examiner columnist Jeff Jarvis give 72 hours. The script says Stan arrived before the deadline. Leave the countdown and the passport out of the visuals. [NASA history](https://www.nasa.gov/wp-content/uploads/static/history/SP-4208/ch19.htm) · [Contemporary report](https://www.washingtonpost.com/archive/politics/1979/07/14/skylab-hunters-warned-of-hazards/9459bb5c-bad2-40ed-9e6c-fde63cc95408/) · [Jeff Jarvis account](https://twit.tv/posts/transcripts/week-in-google-episode-650-transcript)
+- The roof, radio station, airport crowd and onward authentication come from reporting based on the Examiner's coverage and an interview with Jarvis. It identifies balsa wood. NASA's history describes plastic or wood insulation, so the narration uses the shared description. Exact trajectories, object handling and lab staging are reconstructions. Use the archived award photo for the final prop and composition. [Examiner archive and interview](https://www.sfgate.com/sfhistory/article/the-skylab-race-to-san-francisco-18074888.php)
+
+## Delivery review
+
+After the chosen narration arrives, align it and populate the production timeline and contact markers. Review the first, middle and final frame of every shot. Play the bag, roof, pickup and handoff ranges as proxies with sound and inspect consecutive frames at each contact and closest approach. Check the full cut for readable acting, planted feet, purposeful cuts, timing, captions and mix. Run `tools/study/audit_cinematic.py PROJECT MP4 --verify-delivery` on the encoded file, inspect every shot row and contact window, and confirm exact runtime with FFprobe. After any repair, rerun the full audit on the replacement export.
+
+
+## Audio sources
+
+The chosen ElevenLabs download is preserved as `Raw/elevenlabs-narration.mp3`. The project times the cut to that take and records the music and Foley placements in [sound-cues.json](sound-cues.json).
+
+- Music credit for publication. “Sneaky Adventure” by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution. [Track](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Adventure.mp3) · [License information](https://incompetech.com/music/royalty-free/licenses/)
+- Bag, impact and shutter recordings are CC0. [Plastic Bag by EchoCinematics](https://freesound.org/people/EchoCinematics/sounds/533332/) · [Plastic Trash Impact by loganzsound](https://freesound.org/people/loganzsound/sounds/850722/) · [Camera shutter by ScouseMouseJB](https://freesound.org/people/ScouseMouseJB/sounds/351296/)
+- Radio, cabin, thunder and printing press recordings are CC0. [Radio static by jascha23](https://freesound.org/people/jascha23/sounds/161083/) · [Airplane Ambiance by RyanKingArt](https://freesound.org/people/RyanKingArt/sounds/702132/) · [Thunder Clap And Rumble #1 by Kinoton](https://freesound.org/people/Kinoton/sounds/397952/) · [Heidelberg Printing Press #6 by Joseph Sardin](https://bigsoundbank.com/heidelberg-printing-press-6-s3409.html)

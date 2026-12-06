@@ -1,10 +1,9 @@
-// Calibration actor. Replace this wardrobe and performance with a new cast for the story.
+// Calibration wardrobe. Build a fresh cast for each story.
+import { notice } from './acting.mjs';
+
 export const cast = {
-  maker: { hairStyle:'bun', hair:'#463e38', outfit:'suit', top:'#447274', shirt:'#f5e5cc' }
+  maker: { acted: true, hairStyle: 'bun', hair: '#302824',
+    outfit: 'suit', top: '#0b7960', shirt: '#fff3db' },
 };
 
-export const banks = {
-  maker: {
-    inspect: { expr:'think', stop:'grin', r:'hold', R:'wave', l:'hip', L:'hip', gaze:.55, blink:true }
-  }
-};
+export const banks = { maker: { notice } };

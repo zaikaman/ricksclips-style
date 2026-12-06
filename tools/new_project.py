@@ -13,7 +13,7 @@ def cinematic(project, title):
     template = ROOT / "blender" / "cinematic" / "starter"
     shutil.copytree(template, project / "Blender", ignore=shutil.ignore_patterns("__pycache__", "shot-plan.md"))
     shutil.copyfile(template / "shot-plan.md", project / "shot-plan.md")
-    spec = {"title": title, "frames": 36, "max_seconds": 60}
+    spec = {"title": title, "frames": 36, "max_seconds": 60, "character_palette": "flat"}
     (project / "Blender" / "project.json").write_text(json.dumps(spec, indent=2) + "\n", encoding="utf-8")
     (project / "caption-phrases.txt").touch()
     (project / "sound-cues.json").write_text('{}\n', encoding="utf-8")
@@ -49,7 +49,7 @@ def main():
     print(f"Created {project}")
     if not args.web:
         print(f"Render the calibration scene: python blender/cinematic/render.py projects/{args.slug} review --calibration")
-        print("Map the hook, action beats and payoff in shot-plan.md. Use docs/12_LEGO_OCTOPUS_STANDARD.md for the approved worked example.")
+        print("Plan story beats and realistic surroundings in shot-plan.md. See the approved cut and examples in docs/14_ISLAND_WITH_ONE_RULE_STANDARD.md.")
 
 
 if __name__ == "__main__":

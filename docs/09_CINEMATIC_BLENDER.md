@@ -1,6 +1,6 @@
 # Textured Blender workflow for future Shorts
 
-Use this workflow with the [approved LEGO Octopus Short and production standard](12_LEGO_OCTOPUS_STANDARD.md). The timestamped examples show how the finished cut connects performance, set, camera and sound.
+Use this workflow with the [approved Island With One Rule cut and production standard](14_ISLAND_WITH_ONE_RULE_STANDARD.md). Its timestamped examples show how the finished cut connects realistic sets, flat stickmen, performance and camera.
 
 ## Start a new short
 
@@ -13,9 +13,9 @@ python tools/new_project.py my-video --title "My Video"
 python blender/cinematic/render.py projects/my-video review --calibration
 ```
 
-The starter's silent 36-frame calibration shot checks the renderer. For production, send the user the script with inline ElevenLabs performance tags such as `[excited]`, `[sarcastic]`, and `[curious]`. Ask them to upload their downloaded take and wait for it before timing or rendering the video. If the user has already uploaded the chosen take, use it directly.
+The silent 36-frame calibration checks the renderer and shows how photographic texture maps, modelled hardware, foreground props and practical light read around a flat character. For production, send the user the script with `[excited]` on the hook and on the major turns, using the [narration style guide](02_SCRIPT_WRITING.md#direct-the-narration). Ask them to upload their downloaded take and wait for it before timing or rendering the video. If the user has already uploaded the chosen take, use it directly.
 
-Use `shot-plan.md` to map the opening, physical story beats and payoff, then plan the hardest interaction before building the other shots. Use the [LEGO scene walkthrough](12_LEGO_OCTOPUS_STANDARD.md#watch-these-beats-before-staging) to locate the matching code. The [Japan office study](11_PUSH_OUT_ROOM_STANDARD.md) and [X video comparison](10_X_VIDEO_QUALITY.md) have additional examples of staging, depth and pacing.
+Use `shot-plan.md` to map the opening, physical story beats, payoff and set details. Plan the hardest interaction before building the other shots. Use the [island scene walkthrough](14_ISLAND_WITH_ONE_RULE_STANDARD.md#what-to-study-in-the-cut) to find worked examples. [Five More Years](13_FIVE_MORE_YEARS_STANDARD.md#plan-the-action-before-the-camera), [Japan office](11_PUSH_OUT_ROOM_STANDARD.md) and the [X video comparison](10_X_VIDEO_QUALITY.md) cover additional approaches to staging, depth and pacing.
 
 | Input | What to put there |
 | --- | --- |
@@ -23,11 +23,18 @@ Use `shot-plan.md` to map the opening, physical story beats and payoff, then pla
 | `Raw/elevenlabs-narration.<ext>` | The original, user-supplied ElevenLabs download. Keep one chosen take here. Accepts MP3, WAV, M4A, AAC, FLAC, and OGG. |
 | `Blender/project.json` | Video title, total picture frames at 30 fps, and an optional exclusive runtime limit. Round up from the edited mix so every spoken word fits. |
 | `Blender/world.py` | Original 3D geometry, practical lights, materials, and set registrations in `SETS` and `SET_LIGHT`. Register each animated object or its parent in `MOVING_OBJECTS` so batching preserves it. Keep project-specific assets under `Blender/` so edits invalidate the render cache. |
+| `Blender/assets/` | Local photographs or texture maps and their source notes. The starter includes two wood materials ready to use. |
 | `Blender/cast.mjs` | New character wardrobe and pose banks exported as `cast` and `banks`. The pose ID is character, action, and frame joined by hyphens. |
 | `Blender/timeline.py` | Ordered `SHOTS` starting at zero, with 3D camera keys and f-stops. Define `actors(shot, time)` and `animated_props(shot, time)`. Use `attached_props(shot,time,hands)` for physical hand attachments and `accent_at(shot,time,key)` for optional close-ups. Add accent midpoints to `ACCENT_MIDPOINTS` and physical action beats to `REVIEW_TIMES`. |
-| `Raw/alignment/words.json` | Reviewed word timing from `tools/timing.py` on the chosen source take. |
+| `Raw/alignment/words.json` | Reviewed word timing from `tools/timing.py` on the audio used in the edit. |
 | `caption-phrases.txt` and `sound-cues.json` | Script phrases in spoken order and local music and effect cues. |
 | `Raw/mix.wav` and `Raw/words.json` | Final frame-aligned stereo mix and timed caption groups from `tools/prepare_cinematic_audio.py`. The benchmark was mastered to −14 LUFS and −2 dBTP. |
+
+## Tighten long pauses when needed
+
+Keep the original download in `Raw/elevenlabs-narration.<ext>`. If the take has dragging gaps, make a separate silence-only edit, keep its playback speed at 1.0, and compare the edited word order and phrase edges with the original. Time the animation and Foley from the approved edit. Set picture frames from the edit duration at 30 fps, rounding up to fit the complete audio.
+
+Use `python tools/timing.py PROJECT/Raw/narration-tightened.wav PROJECT/script.txt --out PROJECT/Raw/alignment` on the edited take. Run `python tools/prepare_cinematic_audio.py PROJECT --narration-edit PROJECT/Raw/narration-tightened.wav` after the alignment, caption groups and sound cues are ready. The [Five More Years audio preparation](../projects/five-more-years/prepare_edit.py) shows how the worked project applied measured silence cuts. Measure the gaps in each new take.
 
 ## Block acting to the narration
 
@@ -96,11 +103,12 @@ haze_spot(room,'Pool from hanging lamp',(-.4,2.44,.5),(-.17,.5,.8),
 
 ## Quality check before final render
 
-Use the approved LEGO Octopus cut and the user’s current reference to judge the look and pacing. Start with the shot where contact is hardest to sell. Build its main set, lighting, and physical action before filling out the other shots. For each beat, identify what supports the object, what moves it, and what the camera must show. Keep these answers in the scene and action code so the next edit can follow them.
+Use the approved Island With One Rule cut and the user’s current reference to judge the look and pacing. Start with the shot where contact is hardest to sell. Build its main set, lighting, and physical action before filling out the other shots. For each beat, identify what supports the object, what moves it, and what the camera must show. Keep these answers in the scene and action code so the next edit can follow them.
 
 | Check in the shot | Ready for final render |
 | --- | --- |
 | Set and props | Build at a consistent scale. Set the bottom of each prop at the support height and leave clearance around it. Check dish rims, paper corners, cabinet faces, feet, chairs, and cutlery from the widest and closest cameras. Where a door opens, model the cavity, hinge, and swept space. |
+| Environment detail | Compare the set’s widest and tightest views to the approved island cut. Check that the visible materials have scale, roughness and relief, the construction and wear fit the location, and hardware holds up in close-up. Use foreground, middle and background depth. At phone size the faces, hands and story props should still read clearly. |
 | Contact and motion | Check approach, first contact, travel, and release at speed. The hand reaches the handle before the prop moves and stays with it while it is carried. Route the wrist and arm around the prop. Allow space for a lid’s low edge or a door’s outer edge throughout its arc. Check the actor’s hands, legs and body against the table, chair and surrounding set across the motion. Keep a supporting foot fixed during a step. |
 | Lighting and framing | Build around a practical light with softer fill. Keep contact shadows legible and foreground edges textured. Use the camera move to reveal the action. Keep faces, handles, labels, and the payoff legible in the vertical crop and clear of captions. |
 | Edit and sound | Open on a readable action and introduce a second visual development early. Give each change in framing a story purpose. Hold the payoff long enough to register and check that captions leave the prop and face readable. Play the supplied ElevenLabs take with the edit and check cuts and captions against it. Check interim frames for ghosting after retiming. |
@@ -112,7 +120,7 @@ python blender/cinematic/render.py projects/my-video review
 python blender/cinematic/render.py projects/my-video proxy --frames 82-133,343-381
 ```
 
-Use the proxy ranges for the hardest shots during layout and for fast checks after changes. Each range produces a playable clip and uses the corresponding part of `Raw/mix.wav` when available. Once the shots pass in isolation, play the full `proxy` for narration, pacing, and transitions. The runner checks the supplied ElevenLabs take before production and uses a new frame cache if the take or scene changes. Rebuild timings and mix for each replacement take. Use `tools/study/qa_motion.py --reference` to compare the cadence by measurement when helpful.
+Use the proxy ranges for the hardest shots during layout and for fast checks after changes. Each range produces a playable clip and uses the corresponding part of `Raw/mix.wav` when available. Once the shots pass in isolation, play the full `proxy` for narration, pacing, and transitions. The runner checks the supplied ElevenLabs take before production and uses a new frame cache if the take or scene changes. Rebuild timings and mix for each replacement take. Compare the assembled cut with `python tools/study/qa_motion.py VIDEO --reference reference/island-with-one-rule/approved-visual-reference.mp4`. Replay slow or repeated stretches and check what new information the camera or action delivers.
 
 ## Render, repair, and deliver
 
@@ -143,7 +151,9 @@ For moving props, mark the closest pass to neighboring objects as well as first 
 
 ## Look and movement
 
-Build the story's hero props and foreground architecture at real scale. Use beveled edges, material roughness, and shallow relief to distinguish wood, fabric, stone, and metal. Details have to survive a 9:16 crop. Include enough set above and below the actors for a wide reveal.
+New projects use `"character_palette": "flat"`. It isolates the colors on the pose card from set lighting and preserves cast contact shadows. Use saturated wardrobe colors with distinct silhouettes and clean light faces. For a narrow black arm reaching through 3D space, declare `detachedArm` for that action, build the rig with `stick_arm(set_parent, name)`, register its root `rig[0]` in `MOVING_OBJECTS`, and call `pose_stick_arm(rig, hands[actor_index, 'shoulder'], palm, elbow_offset)` in `attached_props`. Hide its root when the card renders the arm. The Five More Years paper push and gold catch show where the palm is positioned relative to the prop.
+
+Build hero props and foreground architecture at real scale. Use bevels, material roughness and shallow relief to distinguish wood, fabric, stone and metal. Detail visible joints, fittings, upholstery and wear. Use `photo_surface('Floorboards', Path('Blender/assets/interior'), scale=.9)` to box-project the starter’s local color, roughness and height maps in set space. Change the mapping scale and grain direction to suit the surface. Include enough set above and below the actors for a wide reveal, and put believable silhouettes and environmental movement into the distance. [Island set examples](14_ISLAND_WITH_ONE_RULE_STANDARD.md#build-realistic-surroundings-around-the-stickmen)
 
 Light each set around a practical source and add a softer, cooler fill. Let the walls fall off away from the light. Use focus distance and f-stop as shot settings. Frame a prop when it drives the action. Follow with a face or a wider view when the reaction carries the joke.
 
@@ -153,7 +163,7 @@ When an action reaches across the depth of a set, export the shoulder anchor wit
 
 Use the [LEGO project source](12_LEGO_OCTOPUS_STANDARD.md#watch-these-beats-before-staging) for grounded pickups, visible prop travel and a moving camera reveal. See the [Japan office project](11_PUSH_OUT_ROOM_STANDARD.md#watch-these-beats-before-staging) for the folder transfer and doorway. The Dulwich source has worked layouts for tables and appliances. In `world.py`, follow `table3` and `dinner_table` for furniture and supported objects, `silver_cover` for a centered handle and rim, and `mic3` for a hinged housing with room inside. In `timeline.py`, follow `attached_props` for the cover, phone, and door. Reuse the construction and contact mechanics for original story assets.
 
-Change the shot when the place, action or point of view changes. The 45.267-second LEGO master averaged 1.81 seconds between detected composition changes, with 29% estimated moving area. Use the motion report to locate quiet stretches, then watch them to see whether the viewer has something new to follow or a payoff worth holding. The shot count and detector counts measure different things.
+Change the shot when the place, action or point of view changes. The 48.667-second island master averaged 1.43 seconds between detected composition changes across 33 shots. Use the motion report to locate quiet stretches, then watch them to see whether the viewer has something new to follow or a payoff worth holding. The shot count and detector counts measure different things.
 
 For a quick prop reveal inside a longer camera move, use the stage's camera accent hook. Push toward the actual model on the corresponding narration, drift through the close-up, and pull back to the main path. This keeps the screen, plate, or control readable without adding a cut to every beat.
 
